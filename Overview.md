@@ -158,6 +158,7 @@ Golang AI applications have incredible potential. With unique features like inex
 - [go-openai](https://github.com/sashabaranov/go-openai): OpenAI ChatGPT, GPT-3, GPT-4, DALL·E, Whisper API wrapper for Go.
 - [go-genai](https://github.com/googleapis/go-genai): Google Gen AI Go SDK provides an interface for developers to integrate Google's generative models into their Go applications.
 - [generative-ai-go](https://github.com/google/generative-ai-go): Go SDK for Google Generative AI.
+- [magic-hour-go](https://github.com/magichourhq/magic-hour-go): Official MIT-licensed Go SDK for the Magic Hour API to generate and edit AI video, images, and audio (text-to-video, image-to-video, lip sync, face swap, AI voice).
 - [openai-go](https://github.com/openai/openai-go): The official Go library for the OpenAI API.
 - [volcengine-go-sdk](https://github.com/volcengine/volcengine-go-sdk): The Volcengine Go SDK is the official Go language SDK for ByteDance's Volcengine cloud computing platform, providing developers with programmatic access to various cloud services through a standardized API interface.
 
