@@ -123,6 +123,7 @@ Golang AI applications have incredible potential. With unique features like inex
 ## [Model Context Protocol](https://modelcontextprotocol.io/introduction)
 
 - [gateway](https://github.com/centralmind/gateway): Universal MCP-Server for your Databases optimized for LLMs and AI-Agents.
+- [hindsight-go-port](https://github.com/nkopylov/hindsight-go-port): Unofficial Go port of the Hindsight agent memory server: long-term memory (retain, recall, reflect) through an HTTP API and 39 MCP tools (Streamable HTTP), on Postgres with pgvector, in one static binary.
 - [mcp-go](https://github.com/mark3labs/mcp-go): A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
 - [mcp-golang](https://github.com/metoro-io/mcp-golang): Write Model Context Protocol servers in few lines of go code.
 - [registry](https://github.com/modelcontextprotocol/registry): A community driven registry service for Model Context Protocol (MCP) servers.
