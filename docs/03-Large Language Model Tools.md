@@ -54,6 +54,8 @@ The [deepseek-go](https://github.com/cohesion-org/deepseek-go) client supports D
 
 [gollm](https://github.com/teilomillet/gollm) provides a unified Go interface for multiple LLM providers, simplifying integration through flexible prompt management and common task functions. This abstraction layer allows developers to write provider-agnostic code, making it easier to experiment with different models or migrate between services.
 
+[magic-hour-go](https://github.com/magichourhq/magic-hour-go) is the official MIT-licensed Go SDK for the Magic Hour API, giving Go developers typed access to AI video, image, and audio generation and editing endpoints including image-to-video, text-to-video, lip sync, face swap, and voice synthesis.
+
 ![gollm](../images/gollm.png)
 
 ## DevTools
