@@ -38,6 +38,8 @@ Agent frameworks in Go enable the creation of autonomous systems capable of inte
 
 [jargo](https://github.com/gojargo/jargo) is a Go framework for real-time voice AI agents. It runs streaming STT, LLM and TTS pipelines or speech-to-speech models over WebRTC (Pion), WebSocket, LiveKit and telephony transports (Twilio, Telnyx, Plivo, Exotel), with turn-taking, barge-in and integrations for 50+ providers.
 
+[harness9](https://github.com/ZhangShenao/harness9) is a local-first agent harness written in Go. Since v2.1.0 it publishes its event-driven runtime as an embeddable Go SDK (`github.com/ZhangShenao/harness9/v2`), with a one-method Provider interface, custom tools wrapped from plain Go functions, and typed run events through `Run` or `RunStream`. Examples for cancellation, concurrent sessions, and tool-failure recovery run without an API key.
+
 The [code-editing-agent](https://github.com/promacanthus/code-editing-agent) provides a concrete example of an AI agent that edits code using the DeepSeek model. This implementation demonstrates how Go-based agents can perform specialized tasks like code modification, showcasing the practical application of agent technology in software development workflows.
 
 ![code-editing-agent](../images/code-editing-agent.png)
