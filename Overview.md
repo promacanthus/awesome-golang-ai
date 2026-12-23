@@ -151,6 +151,7 @@ Golang AI applications have incredible potential. With unique features like inex
 - [kodama](https://github.com/optimiware/kodama): API-first, multi-tenant software factory in Go (Apache-2.0) running sequential container pipelines and AI coding agents (Claude Code, OpenCode, Codex, Pi) on Podman 5 or Kubernetes Jobs, with REST and MCP JSON-RPC edges, an external MCP proxy, an OpenAI-compatible model gateway, gitolite-style Git access control, and human-in-the-loop role inbox approvals.
 - [jargo](https://github.com/gojargo/jargo): Framework for real-time voice AI agents in Go, with STT, LLM and TTS pipelines or speech-to-speech models over WebRTC, WebSocket, LiveKit and telephony, plus turn-taking and barge-in.
 - [harness9](https://github.com/ZhangShenao/harness9): Local-first Go agent harness with a public, embeddable Go SDK (`github.com/ZhangShenao/harness9/v2`): a one-method Provider interface, tools from plain Go functions, and typed run events via Run or RunStream.
+- [mempher](https://github.com/gojargo/mempher): Long-term memory for AI agents in Go, in one PostgreSQL database with pgvector: an append-only message log, hybrid vector and full-text recall, and model-extracted facts with validity windows.
 
 ### SDKs
 
