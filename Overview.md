@@ -263,6 +263,7 @@ Golang AI applications have incredible potential. With unique features like inex
 - [jiagu](https://github.com/bububa/jiagu): Jiagu深度学习自然语言处理工具 知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类.
 - [lingua-go](https://github.com/pemistahl/lingua-go): The most accurate natural language detection library for Go, suitable for short text and mixed-language text.
 - [nlp](https://github.com/james-bowman/nlp): Selected Machine Learning algorithms for natural language processing and semantic analysis in Golang.
+- [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator): Offline library with a small built-in model that answers a yes/no question about English text, or picks one option from a list, with a probability. Written in Rust with a C interface; called from Go through cgo ([example](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples/go)).
 
 ## Linear Algebra
 
