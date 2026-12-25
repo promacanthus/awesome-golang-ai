@@ -42,6 +42,8 @@ Agent frameworks in Go enable the creation of autonomous systems capable of inte
 
 [mempher](https://github.com/gojargo/mempher) is a Go library that gives an agent long-term memory in one PostgreSQL database with pgvector. Messages are stored in an append-only log; a background worker embeds them and extracts facts with validity windows; recall fuses vector and full-text search and returns messages and current facts within a token budget. Embedders and extractors for OpenAI-compatible and Anthropic APIs are included.
 
+[jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins) pairs a zero-dependency Go 1.24 standard-library CLI (`jops`, Apache-2.0) with portable Agent Skills and plugin manifests (Claude Code, Codex, Cursor, Gemini CLI, OpenCode) for Jenkins CI/CD engineering. It packages repeatable Remote API workflows, including build preflight, state-change-only stage tracking, bounded failure log diagnosis, `config.xml` diffs, and SHA-256 artifact verification, into deterministic JSONL commands without requiring server-side Jenkins plugins.
+
 The [code-editing-agent](https://github.com/promacanthus/code-editing-agent) provides a concrete example of an AI agent that edits code using the DeepSeek model. This implementation demonstrates how Go-based agents can perform specialized tasks like code modification, showcasing the practical application of agent technology in software development workflows.
 
 ![code-editing-agent](../images/code-editing-agent.png)

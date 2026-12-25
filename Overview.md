@@ -152,6 +152,7 @@ Golang AI applications have incredible potential. With unique features like inex
 - [jargo](https://github.com/gojargo/jargo): Framework for real-time voice AI agents in Go, with STT, LLM and TTS pipelines or speech-to-speech models over WebRTC, WebSocket, LiveKit and telephony, plus turn-taking and barge-in.
 - [harness9](https://github.com/ZhangShenao/harness9): Local-first Go agent harness with a public, embeddable Go SDK (`github.com/ZhangShenao/harness9/v2`): a one-method Provider interface, tools from plain Go functions, and typed run events via Run or RunStream.
 - [mempher](https://github.com/gojargo/mempher): Long-term memory for AI agents in Go, in one PostgreSQL database with pgvector: an append-only message log, hybrid vector and full-text recall, and model-extracted facts with validity windows.
+- [jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins): Pure Go 1.24 stdlib CLI (`jops`, Apache-2.0) and Agent Skill for Jenkins CI/CD engineering: build preflight, state-change-only run tracking, bounded failure log diagnosis, `config.xml` diffs, and SHA-256 artifact verification for coding agents.
 
 ### SDKs
 
