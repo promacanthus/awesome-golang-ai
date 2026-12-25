@@ -187,6 +187,8 @@ Golang AI applications have incredible potential. With unique features like inex
 - [llm-box](https://github.com/alib8b8/llm-box): Terminal-based AI workflow engine with YAML-driven pipelines, 20+ LLM providers (DeepSeek, Qwen, GLM, Mistral, etc.), and a TUI for workflow management.
 - [ai-panel](https://github.com/ai-dashboad/ai-panel): MIT-licensed self-hosted AI API gateway built with Go (Kratos) and React. OpenAI-compatible multi-provider relay (OpenAI, Anthropic, Gemini, DeepSeek, etc.) with built-in per-token billing, user quotas, failover, and usage analytics.
 
+- [9RouterX](https://github.com/yanstd888/9routerx): MIT-licensed single-binary self-hosted LLM gateway and token saver written in Go with an embedded web dashboard, OpenAI- and Anthropic-compatible endpoints, failover routing, and 416 provider entries.
+
 ## RAG (Retrieval Augmented Generation)
 
 ### Document Parser

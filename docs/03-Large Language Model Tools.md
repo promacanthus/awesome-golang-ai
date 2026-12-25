@@ -82,6 +82,8 @@ The Model Context Protocol (MCP) implementations like [mcp-go](https://github.co
 
 [ai-panel](https://github.com/ai-dashboad/ai-panel) is an MIT-licensed self-hosted AI API gateway built with Go (Kratos) and React. It exposes one OpenAI-compatible endpoint across providers such as OpenAI, Anthropic, Gemini, and DeepSeek, and adds built-in per-token billing, user quotas, failover, and usage analytics for teams that serve LLM access to their own users.
 
+[9RouterX](https://github.com/yanstd888/9routerx) is an MIT-licensed single-binary self-hosted LLM gateway and token saver written in Go with an embedded web dashboard. It exposes unified OpenAI- and Anthropic-compatible endpoints across 416 provider entries (including 248 free models) with automatic failover, model routing, and token usage controls.
+
 ## Conclusion
 
 The Go ecosystem offers a comprehensive set of tools for developing LLM-powered applications, ranging from low-level SDKs to high-level frameworks. The language's strengths in concurrency, performance, and simplicity make it well-suited for building reliable and efficient AI applications. From GPT integrations and ChatGPT apps to sophisticated agent frameworks and development tools, Go provides the necessary components to create production-ready AI systems. As the field of artificial intelligence continues to evolve, the Go community is actively contributing tools that make it easier to leverage large language models in various applications.
