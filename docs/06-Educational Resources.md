@@ -2,7 +2,7 @@
 
 ## Books
 
-The repository provides several key books that serve as foundational resources for AI development in Go:
+These selections from the [book list](../README.md#books) introduce machine learning in Go through explanations and examples.
 
 - [Machine Learning With Go](https://github.com/promacanthus/awesome-golang-ai/blob/main/books/Machine%20Learning%20with%20Go.pdf): A comprehensive guide that introduces machine learning concepts using Go. It covers basic algorithms, data preprocessing, and model evaluation, making it ideal for developers new to AI. The book includes practical examples and code snippets to help readers build their first ML models in Go.
 

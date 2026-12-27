@@ -1,83 +1,33 @@
 # Awesome Golang.AI
 
-[![GitHub stars](https://img.shields.io/github/stars/promacanthus/awesome-golang-ai?style=social)](https://github.com/promacanthus/awesome-golang-ai)
-[![GitHub forks](https://img.shields.io/github/forks/promacanthus/awesome-golang-ai?style=social)](https://github.com/promacanthus/awesome-golang-ai)
-[![License](https://img.shields.io/github/license/promacanthus/awesome-golang-ai)](LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/promacanthus/awesome-golang-ai)](https://github.com/promacanthus/awesome-golang-ai/commits/main)
-
----
-
-**Language** | **语言**  
 [English](README.md) | [中文](README-zh.md)
 
----
+这里收录面向 Go 开发者的 AI 与机器学习资源和实用指南。[完整资源清单](README.md#contents)和指南正文均为英文。
 
-## 概述
+## 资源分类
 
-> 如需快速了解，请参阅 [Overview.md](Overview.md)。
+- [基准测试](README.md#benchmark)
+  - [真实场景](README.md#real-world-challenge) · [语音合成](README.md#text-to-speechtts) · [英文任务](README.md#english) · [中文任务](README.md#chinese)
+  - [数学](README.md#math) · [代码](README.md#code) · [编程智能体](README.md#code-agent) · [搜索智能体](README.md#search-agent) · [工具调用](README.md#tool-use) · [计算机操作](README.md#computer-use)
+  - [开放式任务](README.md#open-ended) · [视觉推理](README.md#visual-reasoning) · [新问题求解](README.md#novel-problem-solving) · [误拒答](README.md#false-refusal) · [多模态任务](README.md#multi-modal)
+- [模型上下文协议（MCP）](README.md#model-context-protocol)
+- [大语言模型](README.md#large-language-model)
+  - [GPT](README.md#gpt) · [对话应用](README.md#chatgpt-apps) · [智能体](README.md#agent) · [SDK](README.md#sdks) · [开发工具](README.md#devtools)
+- [检索增强生成（RAG）](README.md#rag-retrieval-augmented-generation)
+  - [文档解析](README.md#document-parser) · [流水线与数据版本管理](README.md#pipeline-and-data-version) · [向量嵌入](README.md#embedding) · [向量数据库](README.md#vector-database)
+- **机器学习**
+  - [通用机器学习库](README.md#general-machine-learning-libraries) · [神经网络](README.md#neural-networks) · [自然语言处理](README.md#nlp-natural-language-processing)
+  - [线性代数](README.md#linear-algebra) · [概率分布](README.md#probability-distributions)
+  - [决策树](README.md#decision-trees) · [回归](README.md#regression) · [贝叶斯分类器](README.md#bayesian-classifiers)
+  - [推荐引擎](README.md#recommendation-engines) · [进化算法](README.md#evolutionary-algorithms)
+  - [图与图像处理](README.md#graph) · [聚类](README.md#cluster) · [异常检测](README.md#anomaly-detection) · [数据框](README.md#dataframes) · [模型解释](README.md#explaining-model)
+- [书籍](README.md#books) · [基础知识](README.md#basic-knowledge) · [强化学习](README.md#reinforcement-learning) · [数据集](README.md#datasets)
 
-本仓库是一个精选的资源列表，专注于使用 Go 编程语言进行人工智能（AI）和机器学习（ML）开发。它遵循流行的"awesome 列表"格式，将高质量、经过社区验证的工具、库、框架、基准测试和教育材料汇聚到一个有组织的参考资源中。
+## 精选指南
 
-本仓库不包含可执行代码或软件项目。相反，它作为一个发现和参考工具，为对使用 Go 进行 AI 相关任务感兴趣的开发者、研究人员和工程师提供服务。该列表强调了 Go 在性能、并发性和系统级编程方面的优势，使其对构建可扩展的生产级 AI 应用程序特别有价值。
-
-该仓库被划分为明确定义的类别，如基准测试、大语言模型（LLM）工具、检索增强生成（RAG）组件、通用机器学习库、神经网络和教育资源。每个条目都包含资源链接和功能或用途的简要描述。
-
-## 收集范围
-
-awesome-golang-ai 列表涵盖了 AI 和 ML 领域的广泛内容，特别强调实用工具和评估框架。主要类别包括：
-
-- **[基准测试](docs/01-AI%20and%20ML%20Benchmarks.md)**：全面的评估套件，用于评估 LLM 在各个领域的能力，如代码生成、数学推理、多语言理解和现实世界软件工程任务。
-- **[模型上下文协议实现](docs/02-Model%20Context%20Protocol%20Implementations.md)**：用于开发 MCP 客户端和服务端的 Go 库，以及让 AI 应用访问数据库、智能体记忆和代码分析工具的 MCP 服务。
-- **[大语言模型（LLMs）](docs/03-Large%20Language%20Model%20Tools.md)**：与 LLM 相关的资源，包括与主要 AI 平台（OpenAI、Google、Anthropic）交互的 SDK、用于本地模型执行的开发工具如 Ollama、代理框架和基于 Go 的 transformer 模型实现。
-- **[RAG（检索增强生成）](docs/04-RAG%20Components.md)**：构建 RAG 管道的工具，包括用于将 PDF 和办公文件转换为结构化格式的文档解析器、嵌入模型，以及用于高效相似性搜索的向量数据库，如 Milvus 和 Weaviate。
-- **[通用机器学习库](docs/05-Machine%20Learning%20Libraries.md#general-machine-learning-frameworks)**：用于机器学习的 Go 框架和库，包括 Gorgonia、Spago、Golearn 和 Goml，涵盖计算图、神经网络、分类、回归和在线学习。
-- **[神经网络和深度学习](docs/05-Machine%20Learning%20Libraries.md#neural-networks-and-deep-learning)**：用于构建和训练神经网络的专业库，包括前馈网络、自组织映射和循环架构的实现。
-- **[专业领域](docs/05-Machine%20Learning%20Libraries.md#specialized-machine-learning-categories)**：面向神经网络、决策树、贝叶斯分类、文本分类、推荐系统和聚类的专业机器学习库。
-- **[教育材料](docs/06-Educational%20Resources.md)**：支持在 Go 中学习和实验 AI 的书籍、教程和数据集。
-
-该列表还包括新兴标准，如**模型上下文协议（MCP）**，它支持 LLM 应用程序与外部工具之间的集成，突出了项目对实用、可互操作的 AI 开发的关注。
-
-## 目标受众
-
-本仓库的主要受众包括：
-
-- **Go 开发者**：探索将 AI/ML 集成到应用程序中
-- **机器学习工程师**：寻求用于 AI 系统的高性能、并发后端
-- **研究人员**：评估 LLM 或在 Go 中构建实验管道
-- **DevOps 和 MLOps 工程师**：对在生产环境中部署 AI 模型感兴趣，这些环境中 Go 的效率和可靠性具有优势
-- **学生和学习者**：希望通过 Go 实现来学习 AI 概念
-
-该列表旨在为具有不同技术专业水平的用户提供便利。虽然某些条目假设用户熟悉 AI 概念，但结构和分类允许初学者从基础库到高级框架逐步探索资源。
-
-## 贡献指南
-
-虽然仓库没有明确包含 `CONTRIBUTING.md` 文件或在 `README` 中详细的贡献说明，但它遵循 awesome 列表的标准做法。鼓励用户通过提交拉取请求来添加新的相关资源或改进现有条目。
-
-理想的贡献包括：
-
-- 高质量、积极维护的项目
-- 文档完善的库和工具
-- 有已发布结果或学术支持的基准测试
-- 具有实用价值的教育资源
-
-所有提交都应直接与 Go 中的 AI/ML 开发相关，并且必须提供清晰的描述和有效的链接。缺少正式指导方针表明贡献者在提出添加时应遵循列表的现有格式和结构。
-
-## 如何使用此列表
-
-用户可以通过多种方式利用 awesome-golang-ai 列表：
-
-- **发现**：浏览类别以找到与特定需求相关的工具，例如用于 RAG 的向量数据库或用于调用 LLM API 的 SDK。
-- **评估**：使用基准条目来比较模型性能或评估代码生成或数学推理等领域的能力。
-- **学习**：访问书籍和教程以建立在 Go 中使用 AI 的基础知识。
-- **开发**：将推荐的库和框架集成到项目中，以加速 AI 功能的实现。
-- **研究**：利用标准化的基准测试和数据集进行可重现的实验。
-
-分层结构允许用户从广泛的类别快速导航到特定工具，使用户无需事先了解生态系统即可轻松定位资源。
-
-## 在 Go AI 生态系统中策展的价值
-
-由于与 Python 等语言相比，专注于 AI 的库数量相对较少，策展在 Go AI 生态系统中起着关键作用。通过将分散的资源汇聚到一个组织良好的列表中，awesome-golang-ai 降低了对使用 Go 进行 AI 感兴趣的开发者的入门门槛。
-
-它通过突出成熟、维护良好的项目来促进最佳实践，并通过展示创新工具和研究来鼓励社区增长。该列表还有助于识别生态系统中的差距，指导未来的开发工作。
-
-此外，随着 Go 在后端 AI 服务、微服务和云原生应用程序中的采用率增加，拥有集中化的参考确保开发者可以高效地构建强大、可扩展的 AI 系统，而不会牺牲性能或可靠性。
+- [AI 与机器学习基准测试](docs/01-AI%20and%20ML%20Benchmarks.md)
+- [模型上下文协议（MCP）的 Go 实现](docs/02-Model%20Context%20Protocol%20Implementations.md)
+- [大语言模型开发工具](docs/03-Large%20Language%20Model%20Tools.md)
+- [检索增强生成（RAG）组件](docs/04-RAG%20Components.md)
+- [机器学习库](docs/05-Machine%20Learning%20Libraries.md)
+- [学习资源与学习路径](docs/06-Educational%20Resources.md)

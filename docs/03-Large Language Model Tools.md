@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Go ecosystem offers a rich collection of tools for developing and deploying applications powered by Large Language Models (LLMs). These tools span various categories including GPT integrations, ChatGPT applications, agent frameworks, SDKs for LLM providers, and development tools. This document provides a comprehensive overview of notable tools in each category, their functionality, and practical usage patterns in Go. The analysis is based on the `awesome-golang-ai` repository, which curates high-quality AI-related tools and libraries for the Go programming language.
+This guide explores how Go developers build and deploy applications with large language models (LLMs). It covers GPT integrations, ChatGPT apps, agent frameworks, provider SDKs, and developer tools from the [LLM tools list](../README.md#large-language-model).
 
 ## GPT Integrations
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Go programming language offers a growing ecosystem of machine learning libraries that leverage its strengths in concurrency, performance, and system-level programming. The "awesome-golang-ai" repository curates a comprehensive collection of tools and frameworks that enable developers to implement machine learning workflows entirely in Go. This document provides a detailed analysis of the key libraries available for numerical computing, model training, statistical analysis, and AI development in Go, focusing on their roles in modern ML workflows, implementation capabilities, and performance characteristics.
+The Go programming language offers a growing ecosystem of machine learning libraries that leverage its strengths in concurrency, performance, and system-level programming. This guide explores how [general machine learning libraries](../README.md#general-machine-learning-libraries) and specialized tools support numerical computing, statistical analysis, and model training in Go. It also examines their performance characteristics.
 
 ## General Machine Learning Frameworks
 
@@ -141,7 +141,7 @@ While the repository doesn't explicitly mention ONNX or other standard model for
 
 Go's design principles translate into favorable performance characteristics for machine learning applications, particularly in production environments requiring low-latency inference and scalable training pipelines.
 
-The repository explicitly highlights Go's "inexplicable speed, easy debugging, concurrency" as advantages for AI applications. Several libraries emphasize performance-oriented design:
+Several libraries emphasize performance-oriented design:
 
 - **[CloudForest](https://github.com/ryanbressler/CloudForest)** is described as "fast" and "flexible" with multi-threaded support for decision tree ensembles
 - **[Milvus](https://github.com/milvus-io/milvus)** is characterized as "high-performance" and "cloud-native" for scalable vector search

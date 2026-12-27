@@ -4,7 +4,7 @@
 
 The Model Context Protocol (MCP) is a standardized framework designed to enhance AI model interoperability and context management by enabling seamless communication between large language models (LLMs) and external data sources, tools, and services. MCP facilitates structured data exchange, allowing AI applications to dynamically access and utilize real-time information, databases, APIs, and computational tools while maintaining contextual coherence. This protocol is particularly valuable in agent-based systems, retrieval-augmented generation (RAG), and multi-step reasoning workflows where context preservation and external tool integration are critical.
 
-This guide introduces Go libraries and servers from the [MCP list](../Overview.md#model-context-protocol) and examines mcp-go, mcp-golang, and gateway in detail.
+This guide introduces Go libraries and servers from the [MCP list](../README.md#model-context-protocol) and examines mcp-go, mcp-golang, and gateway in detail.
 
 ## Core Components
 

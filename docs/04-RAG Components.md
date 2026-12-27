@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Retrieval-Augmented Generation (RAG) is a powerful architectural pattern that enhances the accuracy and reliability of Large Language Models (LLMs) by integrating external knowledge sources during inference. This document provides a comprehensive overview of RAG components available in the Go ecosystem, focusing on Document Parsers, Pipeline and Data Versioning tools, Embedding libraries, and Vector Databases. The repository analyzed is a curated list of AI-related tools and libraries for Go, serving as a valuable resource for developers building AI applications with Golang. While the repository itself does not contain implementation code, it catalogs prominent tools and frameworks that can be used to construct complete RAG systems.
+Retrieval-Augmented Generation (RAG) is a powerful architectural pattern that enhances the accuracy and reliability of Large Language Models (LLMs) by integrating external knowledge sources during inference. This guide explains how [RAG components](../README.md#rag-retrieval-augmented-generation) fit together in a Go application, from document parsing and data versioning to embeddings and vector search.
 
 ## RAG Architecture Overview
 

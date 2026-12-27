@@ -4,7 +4,7 @@
 
 The **AI/ML Benchmarks** category in the *awesome-golang-ai* repository provides a comprehensive collection of evaluation frameworks and datasets designed to assess various capabilities of artificial intelligence and machine learning models. These benchmarks are essential for developers and researchers aiming to validate model performance across diverse domains such as reasoning, language understanding, code generation, and multimodal tasks. While the repository itself does not contain Go-specific benchmark implementations, it curates external tools and datasets that can be integrated into Go-based AI/ML workflows using available Go SDKs and libraries.
 
-This document covers selected categories from the [benchmark list](../Overview.md#benchmark) and explains how Go developers can use the tools and datasets in each category. It also outlines practical integration workflows, performance metrics, and best practices for reliable evaluation.
+This document covers selected categories from the [benchmark list](../README.md#benchmark) and explains how Go developers can use the tools and datasets in each category. It also outlines practical integration workflows, performance metrics, and best practices for reliable evaluation.
 
 ## Real World Challenge
 
