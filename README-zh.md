@@ -27,12 +27,12 @@
 awesome-golang-ai 列表涵盖了 AI 和 ML 领域的广泛内容，特别强调实用工具和评估框架。主要类别包括：
 
 - **[基准测试](docs/01-AI%20and%20ML%20Benchmarks.md)**：全面的评估套件，用于评估 LLM 在各个领域的能力，如代码生成、数学推理、多语言理解和现实世界软件工程任务。
-- **[模型上下文协议实现](docs/02-Model%20Context%20Protocol%20Implementations.md)**：与 MCP 相关的资源，包括与主要 AI 平台（OpenAI、Google、Anthropic）交互的 SDK、用于本地模型执行的开发工具如 Ollama、代理框架和基于 Go 的 transformer 模型实现。
+- **[模型上下文协议实现](docs/02-Model%20Context%20Protocol%20Implementations.md)**：用于开发 MCP 客户端和服务端的 Go 库，以及让 AI 应用访问数据库、智能体记忆和代码分析工具的 MCP 服务。
 - **[大语言模型（LLMs）](docs/03-Large%20Language%20Model%20Tools.md)**：与 LLM 相关的资源，包括与主要 AI 平台（OpenAI、Google、Anthropic）交互的 SDK、用于本地模型执行的开发工具如 Ollama、代理框架和基于 Go 的 transformer 模型实现。
 - **[RAG（检索增强生成）](docs/04-RAG%20Components.md)**：构建 RAG 管道的工具，包括用于将 PDF 和办公文件转换为结构化格式的文档解析器、嵌入模型，以及用于高效相似性搜索的向量数据库，如 Milvus 和 Weaviate。
-- **[通用机器学习库](docs/05-Machine%20Learning%20Libraries.md)**：Go 中的基础 ML 库，支持回归、分类、聚类和数据操作等任务，包括 Gorgonia、Gonum 和 Golearn 等库。
-- **[神经网络和深度学习](docs/05-Machine%20Learning%20Libraries.md)**：用于构建和训练神经网络的专业库，包括前馈网络、自组织映射和循环架构的实现。
-- **[专业领域](docs/05-Machine%20Learning%20Libraries.md)**：线性代数、概率分布、进化算法、图处理、异常检测和推荐系统的资源。
+- **[通用机器学习库](docs/05-Machine%20Learning%20Libraries.md#general-machine-learning-frameworks)**：用于机器学习的 Go 框架和库，包括 Gorgonia、Spago、Golearn 和 Goml，涵盖计算图、神经网络、分类、回归和在线学习。
+- **[神经网络和深度学习](docs/05-Machine%20Learning%20Libraries.md#neural-networks-and-deep-learning)**：用于构建和训练神经网络的专业库，包括前馈网络、自组织映射和循环架构的实现。
+- **[专业领域](docs/05-Machine%20Learning%20Libraries.md#specialized-machine-learning-categories)**：面向神经网络、决策树、贝叶斯分类、文本分类、推荐系统和聚类的专业机器学习库。
 - **[教育材料](docs/06-Educational%20Resources.md)**：支持在 Go 中学习和实验 AI 的书籍、教程和数据集。
 
 该列表还包括新兴标准，如**模型上下文协议（MCP）**，它支持 LLM 应用程序与外部工具之间的集成，突出了项目对实用、可互操作的 AI 开发的关注。

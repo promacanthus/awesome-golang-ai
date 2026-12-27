@@ -18,18 +18,18 @@ These books collectively offer a strong foundation for developers at various pro
 
 The repository includes curated tutorials and foundational knowledge materials to support structured learning:
 
-- Hands-on Reinforcement Learning: An interactive tutorial series that introduces reinforcement learning concepts with practical exercises. It uses Go-based examples to demonstrate core principles such as Q-learning, policy gradients, and deep reinforcement learning. This resource is ideal for developers interested in building AI agents that learn from interaction.
+- [Hands-on Reinforcement Learning](https://hrl.boyuai.com/) teaches reinforcement learning through Python notebooks. Its deep reinforcement learning examples use PyTorch.
 These tutorials are designed to bridge theoretical knowledge with practical implementation, enabling learners to build working prototypes while understanding underlying AI principles.
 
 ## Mathematical Foundations
 
 A solid understanding of mathematics is essential for effective AI development. The repository highlights several libraries and resources that support mathematical computation in Go:
 
-- [gosl](https://github.com/muesli/gosl): A powerful numerical library that provides tools for linear algebra, eigenvalues, FFT, optimization, differential equations, and probability distributions. It is particularly useful for developers who need to implement custom mathematical models or understand the numerical underpinnings of machine learning algorithms.
+- [gosl](https://github.com/cpmech/gosl): A powerful numerical library that provides tools for linear algebra, eigenvalues, FFT, optimization, differential equations, and probability distributions. It is particularly useful for developers who need to implement custom mathematical models or understand the numerical underpinnings of machine learning algorithms.
 
-- [sparse](https://github.com/muesli/sparse): A library for sparse matrix operations, which are common in large-scale machine learning applications. It supports efficient storage and computation for high-dimensional data, making it suitable for scientific computing and ML tasks.
+- [sparse](https://github.com/james-bowman/sparse): A library for sparse matrix operations, which are common in large-scale machine learning applications. It supports efficient storage and computation for high-dimensional data, making it suitable for scientific computing and ML tasks.
 
-- [godist](https://github.com/muesli/godist): A Go library for probability distributions and statistical methods. It enables developers to work with various distribution types (e.g., Gaussian, Poisson) and perform statistical inference, which is crucial for Bayesian modeling and uncertainty quantification.
+- [godist](https://github.com/e-dard/godist): A Go library for probability distributions and statistical methods. It enables developers to work with various distribution types (e.g., Gaussian, Poisson) and perform statistical inference, which is crucial for Bayesian modeling and uncertainty quantification.
 
 These libraries empower developers to implement mathematical algorithms from scratch, enhancing their understanding of how AI models operate internally.
 
@@ -37,15 +37,15 @@ These libraries empower developers to implement mathematical algorithms from scr
 
 The repository contains numerous open-source implementations of AI algorithms in Go, providing excellent references for learning and development:
 
-- **Neural Networks**: Libraries like [gobrain](https://github.com/goml/gobrain), [go-deep](https://github.com/patrikeh/go-deep), and [gonn](https://github.com/gonn/gonn) offer implementations of feedforward, recurrent, and self-organizing neural networks. These are ideal for learning how neural networks are structured and trained in Go.
+- **Neural Networks**: Libraries like [gobrain](https://github.com/goml/gobrain), [go-deep](https://github.com/patrikeh/go-deep), and [gonn](https://github.com/fxsjy/gonn) offer implementations of feedforward, recurrent, and self-organizing neural networks. These are ideal for learning how neural networks are structured and trained in Go.
 
 - **General Machine Learning**: Libraries such as [goml](https://github.com/cdipaolo/goml), [golearn](https://github.com/sjwhitworth/golearn), and [gorgonia](https://github.com/gorgonia/gorgonia) provide tools for classification, regression, clustering, and more. [gonum](https://github.com/gonum/gonum) offers robust support for matrices and statistics, forming the backbone of many ML implementations.
 
 - **Specialized Algorithms**:
   - Decision Trees: [CloudForest](https://github.com/ryanbressler/CloudForest) supports Random Forest and Gradient Boosting.
-  - Bayesian Classifiers: [bayesian](https://github.com/muesli/bayesian) and [multibayes](https://github.com/muesli/multibayes) enable probabilistic classification.
+  - Bayesian Classifiers: [bayesian](https://github.com/jbrukh/bayesian) and [multibayes](https://github.com/lytics/multibayes) enable probabilistic classification.
   - Clustering: [gokmeans](https://github.com/mash/gokmeans) and [kmeans](https://github.com/muesli/kmeans) provide k-means clustering implementations.
-  - Evolutionary Algorithms: [eaopt](https://github.com/muesli/eaopt) supports genetic algorithms and particle swarm optimization.
+  - Evolutionary Algorithms: [eaopt](https://github.com/MaxHalford/eaopt) supports genetic algorithms and particle swarm optimization.
 
 These implementations allow developers to study real-world code, understand algorithmic nuances, and adapt solutions to their own projects.
 
@@ -55,17 +55,17 @@ For developers aiming to build production-grade AI applications, the repository 
 
 - **Large Language Model (LLM) Integration**:
   - [ollama](https://github.com/ollama/ollama): Enables local execution of LLMs like Llama 3.3 and Gemma 2.
-  - [go-openai](https://github.com/andrewkroh/go-openai): Official API wrapper for OpenAI services including GPT-4 and DALL·E.
-  - [langchaingo](https://github.com/andrewkroh/langchaingo): LangChain implementation for Go, simplifying the creation of LLM-powered applications.
+  - [go-openai](https://github.com/sashabaranov/go-openai): Community-maintained Go client for OpenAI services including GPT-4 and DALL·E.
+  - [langchaingo](https://github.com/tmc/langchaingo): LangChain implementation for Go, simplifying the creation of LLM-powered applications.
 - **AI Agent Frameworks**:
-  - [swarmgo](https://github.com/andrewkroh/swarmgo): Allows creation of coordinated AI agents.
-  - [core](https://github.com/andrewkroh/core): A framework for building autonomous agents and one-shot workflows.
-  - [code-editing-agent](https://github.com/andrewkroh/code-editing-agent): Example of a Go-based AI agent using DeepSeek for code editing.
+  - [swarmgo](https://github.com/prathyushnallamothu/swarmgo): Allows creation of coordinated AI agents.
+  - [core](https://github.com/jpmcb/agent-api-core): A framework for building autonomous agents and one-shot workflows.
+  - [code-editing-agent](https://github.com/promacanthus/code-editing-agent): Example of a Go-based AI agent using DeepSeek for code editing.
 - **RAG (Retrieval-Augmented Generation)**:
-  - [pachyderm](https://github.com/andrewkroh/pachyderm): Tools like pachyderm support data versioning and pipeline management.
-  - [MinerU](https://github.com/andrewkroh/MinerU) and [marker](https://github.com/andrewkroh/marker) convert PDFs to structured formats for AI processing.
+  - [pachyderm](https://github.com/pachyderm/pachyderm): Tools like pachyderm support data versioning and pipeline management.
+  - [MinerU](https://github.com/opendatalab/MinerU) and [marker](https://github.com/datalab-to/marker) convert PDFs to structured formats for AI processing.
 - **Vector Databases**:
-  - [milvus](https://github.com/andrewkroh/milvus) and [weaviate](https://github.com/andrewkroh/weaviate) provide scalable vector search capabilities essential for semantic retrieval in RAG systems.
+  - [milvus](https://github.com/milvus-io/milvus) and [weaviate](https://github.com/weaviate/weaviate) provide scalable vector search capabilities essential for semantic retrieval in RAG systems.
 
 These tools enable developers to move beyond theoretical models and build scalable, real-world AI applications with Go.
 

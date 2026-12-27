@@ -23,7 +23,7 @@ Golang AI applications have incredible potential. With unique features like inex
 - [BBH](https://github.com/suzgunmirac/BIG-Bench-Hard): Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them.
 - [BIG-bench](https://github.com/google/BIG-bench): Beyond the Imitation Game collaborative benchmark for measuring and extrapolating the capabilities of language models.
 - [GPQA](https://github.com/idavidrein/gpqa): GPQA: A Graduate-Level Google-Proof Q&A Benchmark.
-- [HelloSwag](https://github.com/rowanz/hellaswag): HellaSwag: Can a Machine _Really_ Finish Your Sentence?
+- [HellaSwag](https://aclanthology.org/P19-1472/): HellaSwag: Can a Machine _Really_ Finish Your Sentence?
 - [IFEval](https://huggingface.co/datasets/google/IFEval): IFEval is designed to systematically evaluate the instruction-following capabilities of large language models by incorporating 25 verifiable instruction types (e.g., format constraints, keyword inclusion) and applying dual strict-loose metrics for automated, objective assessment of model compliance.
 - [LiveBench](https://github.com/LiveBench/LiveBench): A Challenging, Contamination-Free LLM Benchmark.
 - [MMLU](https://github.com/hendrycks/test): Measuring Massive Multitask Language Understanding ICLR 2021.
@@ -44,18 +44,18 @@ Golang AI applications have incredible potential. With unique features like inex
 - [AIME](https://github.com/eth-sri/matharena): Evaluation of LLMs on latest math competitions.
 - [grade-school-math](https://github.com/openai/grade-school-math): The GSM8K dataset contains 8.5K grade school math word problems designed to evaluate multi-step reasoning capabilities in language models, revealing that even large transformers struggle with these conceptually simple yet procedurally complex tasks.
 - [MATH](https://github.com/hendrycks/math): The MATH Dataset for NeurIPS 2021, is a benchmark for evaluating mathematical problem-solving capabilities, offering dataset loaders, evaluation code, and pre-training data.
-- [matharena](https://github.com/eth-sri/matharena?utm_source=chatgpt.com): Evaluation of LLMs on latest math competitions.
+- [matharena](https://github.com/eth-sri/matharena): Evaluation of LLMs on latest math competitions.
 - [MathVista](https://github.com/lupantech/MathVista): MathVista: data, code, and evaluation for Mathematical Reasoning in Visual Contexts.
 - [Omni-MATH](https://github.com/KbsdJames/Omni-MATH): Omni-MATH is a comprehensive and challenging benchmark specifically designed to assess LLMs' mathematical reasoning at the Olympiad level.
 - [imobench](https://github.com/google-deepmind/superhuman/tree/main/imobench): The IMO-Bench dataset is a gold-standard suite of rigorous mathematical reasoning benchmarks derived from International Mathematical Olympiad problems, used to test the limits of AI's ability to perform complex, robust mathematical proofs and derivations.
-- [TAU-bench](https://github.com/sierra-research/tau-bench): TauBench is an open-source benchmark suite designed to evaluate the performance of large language models (LLMs) on complex reasoning tasks across multiple domains.
+- [TAU-bench](https://github.com/sierra-research/tau-bench): Evaluates how agents use tools and follow policies in simulated airline and retail conversations.
 
 ### Code
 
 - [AIDER](https://github.com/Aider-AI/aider): The leaderboards page of aider presents a performance comparison of various LLMs in programming-related tasks, such as code writing and editing.
 - [BFCL](https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html): BFCL aims to provide a thorough study of the function-calling capability of different LLMs.
 - [BigCodeBench](https://github.com/bigcode-project/bigcodebench/): [ICLR'25] BigCodeBench: Benchmarking Code Generation Towards AGI.
-- [Code4Bench](https://github.com/code4bench/Code4Bench): A Mutildimensional Benchmark of Codeforces Data for Different Program Analysis Techniques.
+- [Code4Bench](https://github.com/code4bench/Code4Bench): A Multidimensional Benchmark of Codeforces Data for Different Program Analysis Techniques.
 - [CRUXEval](https://github.com/facebookresearch/cruxeval): Code Reasoning, Understanding, and Execution Evaluation.
 - [HumanEval](https://github.com/openai/human-eval): Code for the paper "Evaluating Large Language Models Trained on Code".
 - [HLE](https://github.com/centerforaisafety/hle): Humanity's Last Exam.
@@ -162,7 +162,7 @@ Golang AI applications have incredible potential. With unique features like inex
 - [go-anthropic](https://github.com/liushuangls/go-anthropic): Anthropic Claude API wrapper for Go.
 - [go-openai](https://github.com/sashabaranov/go-openai): OpenAI ChatGPT, GPT-3, GPT-4, DALL·E, Whisper API wrapper for Go.
 - [go-genai](https://github.com/googleapis/go-genai): Google Gen AI Go SDK provides an interface for developers to integrate Google's generative models into their Go applications.
-- [generative-ai-go](https://github.com/google/generative-ai-go): Go SDK for Google Generative AI.
+- [generative-ai-go](https://github.com/google/generative-ai-go): Deprecated Google AI Go SDK. Use `go-genai` for new projects.
 - [magic-hour-go](https://github.com/magichourhq/magic-hour-go): Official MIT-licensed Go SDK for the Magic Hour API to generate and edit AI video, images, and audio (text-to-video, image-to-video, lip sync, face swap, AI voice).
 - [openai-go](https://github.com/openai/openai-go): The official Go library for the OpenAI API.
 - [volcengine-go-sdk](https://github.com/volcengine/volcengine-go-sdk): The Volcengine Go SDK is the official Go language SDK for ByteDance's Volcengine cloud computing platform, providing developers with programmatic access to various cloud services through a standardized API interface.
@@ -179,10 +179,10 @@ Golang AI applications have incredible potential. With unique features like inex
 - [llama.go](https://github.com/gotzmann/llama.go): llama.go is like llama.cpp in pure Golang.
 - [eino](https://github.com/cloudwego/eino): The ultimate LLM/AI application development framework in Golang.
 - [fabric](https://github.com/danielmiessler/fabric): fabric is an open-source framework for augmenting humans using AI. It provides a modular framework for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.
-- [genkit](https://github.com/firebase/genkit): An open source framework for building AI-powered apps with familiar code-centric patterns. Genkit makes it easy to develop, integrate, and test AI features with observability and evaluations. Genkit works with various models and platforms.
+- [genkit](https://github.com/genkit-ai/genkit): An open source framework for building AI-powered apps with familiar code-centric patterns. Genkit makes it easy to develop, integrate, and test AI features with observability and evaluations. Genkit works with various models and platforms.
 - [swarmgo](https://github.com/prathyushnallamothu/swarmgo): SwarmGo (agents-sdk-go) is a Go package that allows you to create AI agents capable of interacting, coordinating, and executing tasks.
 - [orra](https://github.com/orra-dev/orra): The orra-dev/orra project offers resilience for AI agent workflows.
-- [core](https://github.com/agent-api/core): A fast, agnostic, and powerful Go AI framework for one-shot workflows, building autonomous agents, and working with LLM providers.
+- [core](https://github.com/jpmcb/agent-api-core): A fast, agnostic, and powerful Go AI framework for one-shot workflows, building autonomous agents, and working with LLM providers.
 - [gollm](https://github.com/teilomillet/gollm): Unified Go interface for Language Model (LLM) providers. Simplifies LLM integration with flexible prompt management and common task functions.
 - [llm-box](https://github.com/alib8b8/llm-box): Terminal-based AI workflow engine with YAML-driven pipelines, 20+ LLM providers (DeepSeek, Qwen, GLM, Mistral, etc.), and a TUI for workflow management.
 - [ai-panel](https://github.com/ai-dashboad/ai-panel): MIT-licensed self-hosted AI API gateway built with Go (Kratos) and React. OpenAI-compatible multi-provider relay (OpenAI, Anthropic, Gemini, DeepSeek, etc.) with built-in per-token billing, user quotas, failover, and usage analytics.
@@ -204,12 +204,12 @@ Golang AI applications have incredible potential. With unique features like inex
 
 ### Embedding
 
-- [embedding-knowledge-base](https://github.com/webws/embedding-knowledge-base): a local knowledge base based on chatgpt Embedding and qdrant, supporting data import and Q&A.
+- [embedding-knowledge-base](https://pkg.go.dev/github.com/webws/embedding-knowledge-base): a local knowledge base based on chatgpt Embedding and qdrant, supporting data import and Q&A.
 
 #### Benchmark
 
 - [MTEB](https://github.com/embeddings-benchmark/mteb): MTEB (Massive Text Embedding Benchmark) is an open-source benchmarking framework for evaluating and comparing text embedding models across 8 tasks (e.g., classification, retrieval, clustering) using 58 datasets in 112 languages, providing standardized performance metrics for model selection.
-- [BRIGHT](https://github.com/xlang-ai/BRIGHT): BBRIGHT is a realistic, challenging benchmark for reasoning-intensive retrieval, featuring 12 diverse datasets (math, code, biology, etc.) to evaluate retrieval models across complex, context-rich queries requiring logical inference.
+- [BRIGHT](https://github.com/xlang-ai/BRIGHT): BRIGHT is a realistic, challenging benchmark for reasoning-intensive retrieval, featuring 12 diverse datasets (math, code, biology, etc.) to evaluate retrieval models across complex, context-rich queries requiring logical inference.
 
 ### Vector Database
 
@@ -225,7 +225,7 @@ Golang AI applications have incredible potential. With unique features like inex
 
 ## General Machine Learning libraries
 
-- [eaopt](https://github.com/MaxHalford/eaopt): Evolutionary optimization library for Go (genetic algorithm, partical swarm optimization, differential evolution).
+- [eaopt](https://github.com/MaxHalford/eaopt): Evolutionary optimization library for Go (genetic algorithm, particle swarm optimization, differential evolution).
 - [go-datamining](https://github.com/vly/go-datamining): Basic collection of data mining algorithms implemented in Go.
 - [goml](https://github.com/cdipaolo/goml)：On-line Machine Learning in Go (and so much more).
 - [golearn](https://github.com/sjwhitworth/golearn): simple and customizable batteries included ML library in Go.
@@ -247,7 +247,7 @@ Golang AI applications have incredible potential. With unique features like inex
 - [go-ctr](https://github.com/auxten/go-ctr): Go DeepLearning based Recommendation Framework.
 - [go-deep](https://github.com/patrikeh/go-deep): Artificial Neural Network.
 - [go-infer](https://github.com/f8-pub/go-infer): Go framework for DL model inference and API deployment.
-- [gomid](https://github.com/surenderthakran/gomind): A simplistic Neural Network Library in Go.
+- [gomind](https://github.com/surenderthakran/gomind): A simplistic Neural Network Library in Go.
 - [gomlx](https://github.com/gomlx/gomlx): An Accelerated Machine Learning Framework For Go.
 - [go-neural](https://github.com/NOX73/go-neural): Neural network implementation on golang.
 - [go-neural](https://github.com/milosgajdos/go-neural): Feedforward Neural Networks in Go.
@@ -264,7 +264,7 @@ Golang AI applications have incredible potential. With unique features like inex
 - [jiagu](https://github.com/bububa/jiagu): Jiagu深度学习自然语言处理工具 知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类.
 - [lingua-go](https://github.com/pemistahl/lingua-go): The most accurate natural language detection library for Go, suitable for short text and mixed-language text.
 - [nlp](https://github.com/james-bowman/nlp): Selected Machine Learning algorithms for natural language processing and semantic analysis in Golang.
-- [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator): Offline library with a small built-in model that answers a yes/no question about English text, or picks one option from a list, with a probability. Written in Rust with a C interface; called from Go through cgo ([example](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples/go), which requires the native library and the local model bundle, about 600 MB).
+- [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator): Offline library that answers a yes/no question about English text, or picks one option from a list, with a probability. Written in Rust with a C interface; called from Go through cgo ([example](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples/go), which requires the native library and a separately downloaded local model bundle of about 600 MB).
 
 ## Linear Algebra
 
@@ -282,7 +282,7 @@ Golang AI applications have incredible potential. With unique features like inex
 ## Regression
 
 - [regression](https://github.com/sajari/regression): Multivariable regression library in Go.
-- [ridge](https://github.com/promacanthus/ridge): Ridge regression in Go.
+- [ridge](https://pkg.go.dev/github.com/promacanthus/ridge): Ridge regression in Go.
 
 ## Bayesian Classifiers
 
@@ -297,7 +297,7 @@ Golang AI applications have incredible potential. With unique features like inex
 
 ## Evolutionary Algorithms
 
-- [eaopt](https://github.com/MaxHalford/eaopt): Evolutionary optimization library for Go (genetic algorithm, partical swarm optimization, differential evolution).
+- [eaopt](https://github.com/MaxHalford/eaopt): Evolutionary optimization library for Go (genetic algorithm, particle swarm optimization, differential evolution).
 - [evo](https://github.com/cbarrick/evo): Evolutionary Algorithms in Go.
 
 ## Graph
@@ -347,4 +347,4 @@ Golang AI applications have incredible potential. With unique features like inex
 
 # Datasets
 
-- [LendingClub]()
+- [LendingClub](https://www.kaggle.com/datasets/wordsforthewise/lending-club)

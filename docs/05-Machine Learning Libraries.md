@@ -28,8 +28,8 @@ The repository lists multiple neural network implementations, each with differen
 
 - **[Gobrain](https://github.com/goml/gobrain)**: A straightforward neural network implementation suitable for educational purposes and simple applications
 - **[Go-deep](https://github.com/patrikeh/go-deep)**: An artificial neural network library with support for various activation functions and training algorithms
-- **[Neurgo](https://github.com/Neurgo/Neurgo)**: A neural network toolkit providing modular components for building custom architectures
-- **[Gonn](https://github.com/gonn/gonn)**: Implements multiple neural network types including backpropagation (BPNN), radial basis function (RBF), and perceptron networks
+- **[Neurgo](https://github.com/tleyden/neurgo)**: A neural network toolkit providing modular components for building custom architectures
+- **[Gonn](https://github.com/fxsjy/gonn)**: Implements multiple neural network types including backpropagation (BPNN), radial basis function (RBF), and perceptron networks
 
 ### Decision Trees and Ensembles
 
@@ -47,16 +47,16 @@ The ecosystem includes bayesian for Naive Bayesian classification and multibayes
 
 Several recommendation system implementations are available:
 
-- **[Gorse](https://github.com/zhubowen/gorse)**: A comprehensive recommender system engine with support for collaborative filtering and content-based approaches
-- **[Regommend](https://github.com/zhubowen/regommend)**: A recommendation engine designed for integration into Go applications
-- **[Too](https://github.com/zhubowen/too)**: A simple recommendation engine built on top of Redis for fast in-memory operations
+- **[Gorse](https://github.com/gorse-io/gorse)**: A comprehensive recommender system engine with support for collaborative filtering and content-based approaches
+- **[Regommend](https://github.com/muesli/regommend)**: A recommendation engine designed for integration into Go applications
+- **[Too](https://github.com/FurqanSoftware/too)**: A simple recommendation engine built on top of Redis for fast in-memory operations
 
 ### Clustering Algorithms
 
 For unsupervised learning tasks, Go offers multiple k-means implementations:
 
-- **[Gokmeans](https://github.com/zhubowen/gokmeans)**: A k-means algorithm implementation with focus on performance
-- **[Kmeans](https://github.com/zhubowen/kmeans)**: Another k-means clustering implementation with straightforward API
+- **[Gokmeans](https://github.com/mash/gokmeans)**: A k-means algorithm implementation with focus on performance
+- **[Kmeans](https://github.com/muesli/kmeans)**: Another k-means clustering implementation with straightforward API
 
 ![specialized machine learning categories](../images/specialized-machine-learning-categories.png)
 
@@ -95,7 +95,7 @@ Specialized neural network libraries offer more focused functionality:
 
 For data manipulation and preprocessing, several DataFrame implementations are available:
 
-- **[Gota](https://github.com/go-gota/gota  )**: Provides DataFrame functionality for data wrangling and analysis
+- **[Gota](https://github.com/go-gota/gota)**: Provides DataFrame functionality for data wrangling and analysis
 - **[Dataframe-go](https://github.com/rocketlaunchr/dataframe-go)**: Offers data frame capabilities for statistics and machine learning
 - **[Qframe](https://github.com/tobgu/qframe)**: Implements immutable data frames for reliable data manipulation
 
@@ -123,7 +123,7 @@ The repository highlights several libraries that facilitate integration between 
 
 **MCP (Model Context Protocol)** implementations like **mcp-go** and **mcp-golang** enable seamless integration between LLM applications and external data sources and tools. These libraries allow Go applications to interact with external systems through standardized protocols, enhancing interoperability.
 
-**[Gollm](https://github.com/zhubowen/gollm)** provides a unified interface for language model providers, simplifying integration with various LLM platforms. This abstraction layer allows developers to switch between different providers without changing their core application logic.
+**[Gollm](https://github.com/teilomillet/gollm)** provides a unified interface for language model providers, simplifying integration with various LLM platforms. This abstraction layer allows developers to switch between different providers without changing their core application logic.
 
 For vector storage and similarity search, the ecosystem integrates with external databases:
 
@@ -131,9 +131,9 @@ For vector storage and similarity search, the ecosystem integrates with external
 - **[Weaviate](https://github.com/Weaviate/weaviate)**: An open-source vector database that combines vector search with structured filtering
 - **[TiDB](https://github.com/pingcap/tidb)**: A distributed SQL database that can be used for structured data storage alongside ML workflows
 
-The **[gpt4all-bindings](https://github.com/gpt4all/gpt4all-bindings)** provide interfaces to local LLMs, enabling integration with GPT4All models for offline inference scenarios.
+The **[gpt4all-bindings](https://github.com/nomic-ai/gpt4all/tree/41c9013fa46a194b3e4fee6ced1b9d1b65e177ac/gpt4all-bindings/golang)** provide interfaces to local LLMs, enabling integration with GPT4All models for offline inference scenarios.
 
-While the repository doesn't explicitly mention ONNX or other standard model format support, the presence of API wrappers for major LLM providers (**[openai-go](https://github.com/sashabaranov/openai-go)**, **[anthropic-sdk-go](https://github.com/anthropic/anthropic-sdk-go)**, **[deepseek-go](https://github.com/cohesion-org/deepseek-go)**) indicates strong integration capabilities with external AI services.
+While the repository doesn't explicitly mention ONNX or other standard model format support, the presence of API wrappers for major LLM providers (**[openai-go](https://github.com/openai/openai-go)**, **[anthropic-sdk-go](https://github.com/anthropics/anthropic-sdk-go)**, **[deepseek-go](https://github.com/cohesion-org/deepseek-go)**) indicates strong integration capabilities with external AI services.
 
 ![integration with external systems](../images/integration-with-external-systems.png)
 
@@ -143,7 +143,7 @@ Go's design principles translate into favorable performance characteristics for 
 
 The repository explicitly highlights Go's "inexplicable speed, easy debugging, concurrency" as advantages for AI applications. Several libraries emphasize performance-oriented design:
 
-- **[CloudForest](https://github.com/zhubowen/cloudforest)** is described as "fast" and "flexible" with multi-threaded support for decision tree ensembles
+- **[CloudForest](https://github.com/ryanbressler/CloudForest)** is described as "fast" and "flexible" with multi-threaded support for decision tree ensembles
 - **[Milvus](https://github.com/milvus-io/milvus)** is characterized as "high-performance" and "cloud-native" for scalable vector search
 - **[Gota](https://github.com/go-gota/gota)** and other data manipulation libraries are designed for efficient data wrangling in ML workflows
 

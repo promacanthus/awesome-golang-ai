@@ -74,15 +74,15 @@ Several frameworks and tools in the Go ecosystem facilitate the integration of R
 
 Langchaingo is a Go implementation of the popular LangChain framework, providing tools and abstractions for building LLM-based applications in Go. It likely includes components for implementing RAG patterns, such as document loaders, text splitters, vector store integrations, and retrieval chains. By using Langchaingo, Go developers can leverage familiar patterns from the LangChain ecosystem while building applications in their preferred language.
 
-### [Genkit](https://github.com/genkit/genkit)
+### [Genkit](https://github.com/genkit-ai/genkit)
 
 Genkit is an open-source framework for building AI-powered applications with code-centric patterns. It emphasizes observability and evaluations, making it easier to develop, integrate, and test AI features. Genkit works with various models and platforms, providing flexibility in choosing the underlying LLM and embedding providers. Its focus on developer experience and testing makes it suitable for building production-grade RAG applications.
 
-### [Eino](https://github.com/enio/enio)
+### [Eino](https://github.com/cloudwego/eino)
 
 Eino is described as the ultimate LLM/AI application development framework in Golang, suggesting comprehensive support for building complex AI applications, including those with RAG architectures. As a full-featured framework, it likely provides integrated support for the various components needed in RAG systems.
 
-### [Gollm](https://github.com/gollm/gollm)
+### [Gollm](https://github.com/teilomillet/gollm)
 
 Gollm provides a unified Go interface for multiple LLM providers, simplifying the integration of different models into RAG systems. This abstraction layer allows developers to switch between providers without changing their application code, providing flexibility in choosing the most appropriate LLM for their use case.
 

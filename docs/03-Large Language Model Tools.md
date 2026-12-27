@@ -26,9 +26,9 @@ Agent frameworks in Go enable the creation of autonomous systems capable of inte
 
 [orra](https://github.com/orra-dev/orra) offers resilience for AI agent workflows, addressing the challenge of maintaining reliable operation in complex agent systems. This tool is essential for production environments where agent workflows must handle failures gracefully and maintain state consistency.
 
-[core](https://github.com/agent-api/core) is a fast, agnostic, and powerful Go AI framework designed for one-shot workflows and building autonomous agents. It supports integration with various LLM providers, making it a flexible choice for developers who need to work with multiple language model services.
+[core](https://github.com/jpmcb/agent-api-core) is a fast, agnostic, and powerful Go AI framework designed for one-shot workflows and building autonomous agents. It supports integration with various LLM providers, making it a flexible choice for developers who need to work with multiple language model services.
 
-[enio](https://github.com/enio/enio) is the ultimate LLM/AI application development framework in Golang.
+[Eino](https://github.com/cloudwego/eino) is a Go framework for building LLM applications.
 
 [golem](https://github.com/abubakarsiddik31/golem) is a Go framework for building dependable AI agents with compile-time type safety via generics (`Agent[Deps, Out]`), zero external dependencies, native Model Context Protocol (MCP) support, and layout-aware document extraction.
 
@@ -54,7 +54,7 @@ Software Development Kits (SDKs) for LLM providers are essential tools that simp
 
 The official [openai-go](https://github.com/openai/openai-go) library provides access to OpenAI's API, offering type-safe interfaces and comprehensive documentation. For developers seeking alternatives, [go-openai](https://github.com/sashabaranov/go-openai) serves as a popular wrapper for OpenAI's ChatGPT, GPT-3, GPT-4, DALL·E, and Whisper APIs, providing additional convenience functions and community-driven features.
 
-For Google's AI services, the [generative-ai-go](https://github.com/google/generative-ai-go) SDK enables integration with Google's generative AI models. Developers working with Anthropic's models can use either the official [anthropic-sdk-go](https://github.com/anthropics/anthropic-sdk-go) or the community-maintained [go-anthropic](https://github.com/liushuangls/go-anthropic) wrapper for Claude API access.
+Google recommends [go-genai](https://github.com/googleapis/go-genai) for the Gemini API. The older [generative-ai-go](https://github.com/google/generative-ai-go) SDK is deprecated. Developers working with Anthropic's models can use either the official [anthropic-sdk-go](https://github.com/anthropics/anthropic-sdk-go) or the community-maintained [go-anthropic](https://github.com/liushuangls/go-anthropic) wrapper for Claude API access.
 
 The [deepseek-go](https://github.com/cohesion-org/deepseek-go) client supports Deepseek models including R-1, Chat V3, and Coder, with additional support for external providers like Azure, OpenRouter, and Local Ollama. This demonstrates the trend toward multi-provider SDKs that allow developers to switch between different LLM services with minimal code changes.
 
@@ -70,7 +70,7 @@ Development tools for LLM applications in Go enhance the development workflow by
 
 [langchaingo](https://github.com/tmc/langchaingo) brings the popular LangChain framework to Go, providing the easiest way to write LLM-based programs. This tool offers high-level abstractions for common patterns like chains, agents, and memory management, significantly reducing the complexity of building sophisticated LLM applications.
 
-[genkit](https://github.com/firebase/genkit) is an open-source framework for building AI-powered applications with familiar code-centric patterns. It emphasizes observability and evaluations, making it easier to develop, integrate, and test AI features. The framework works with various models and platforms, providing flexibility in technology choices.
+[genkit](https://github.com/genkit-ai/genkit) is an open-source framework for building AI-powered applications with familiar code-centric patterns. It emphasizes observability and evaluations, making it easier to develop, integrate, and test AI features. The framework works with various models and platforms, providing flexibility in technology choices.
 
 [ai-gateway](https://github.com/ferro-labs/ai-gateway) is a high-performance AI gateway written in Go that routes requests across multiple LLM providers through a single OpenAI-compatible API. It is especially useful for production deployments that need routing strategies, retries, guardrails, caching, observability, and MCP support without introducing a heavyweight proxy layer.
 

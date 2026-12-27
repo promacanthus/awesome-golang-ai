@@ -4,11 +4,11 @@
 
 The Model Context Protocol (MCP) is a standardized framework designed to enhance AI model interoperability and context management by enabling seamless communication between large language models (LLMs) and external data sources, tools, and services. MCP facilitates structured data exchange, allowing AI applications to dynamically access and utilize real-time information, databases, APIs, and computational tools while maintaining contextual coherence. This protocol is particularly valuable in agent-based systems, retrieval-augmented generation (RAG), and multi-step reasoning workflows where context preservation and external tool integration are critical.
 
-In the Go ecosystem, several implementations of MCP have emerged to support high-performance, concurrent, and scalable AI applications. This document provides a comprehensive overview of the key Go-based MCP implementations listed in the awesome-golang-ai repository: mcp-go, mcp-golang, and gateway. Each implementation offers distinct architectural approaches, integration capabilities, and use cases, catering to different project requirements in terms of simplicity, flexibility, and performance.
+This guide introduces Go libraries and servers from the [MCP list](../Overview.md#model-context-protocol) and examines mcp-go, mcp-golang, and gateway in detail.
 
 ## Core Components
 
-The core components related to Model Context Protocol in this repository are three distinct Go implementations that enable LLMs to interact with external systems:
+These projects provide libraries for building MCP applications or servers that expose specific tools and data sources.
 
 - **[mcp-go](https://github.com/mark3labs/mcp-go)**: A full-featured Go implementation of MCP that enables seamless integration between LLM applications and external data sources and tools.
 - **[mcp-golang](https://github.com/metoro-io/mcp-golang)**: A lightweight library that allows developers to write MCP servers in just a few lines of Go code, emphasizing developer productivity and rapid prototyping.

@@ -4,7 +4,7 @@
 
 The **AI/ML Benchmarks** category in the *awesome-golang-ai* repository provides a comprehensive collection of evaluation frameworks and datasets designed to assess various capabilities of artificial intelligence and machine learning models. These benchmarks are essential for developers and researchers aiming to validate model performance across diverse domains such as reasoning, language understanding, code generation, and multimodal tasks. While the repository itself does not contain Go-specific benchmark implementations, it curates external tools and datasets that can be integrated into Go-based AI/ML workflows using available Go SDKs and libraries.
 
-This document explores each benchmark subcategory listed in the README, explaining its purpose, summarizing key tools or datasets, and discussing their relevance to Go-based AI development. It also outlines practical integration workflows, performance metrics, and best practices for reliable evaluation.
+This document covers selected categories from the [benchmark list](../Overview.md#benchmark) and explains how Go developers can use the tools and datasets in each category. It also outlines practical integration workflows, performance metrics, and best practices for reliable evaluation.
 
 ## Real World Challenge
 
@@ -32,13 +32,13 @@ Benchmarks in this category assess English language understanding, reasoning, an
 - **[BBH (BIG-Bench Hard)](https://github.com/suzgunmirac/BIG-Bench-Hard)**: A subset of challenging tasks from the BIG-Bench suite that test advanced reasoning capabilities.
 - **[BIG-bench](https://github.com/google/BIG-bench)**: A collaborative benchmark with hundreds of tasks spanning diverse domains.
 - **[GPQA](https://github.com/idavidrein/gpqa)**: GPQA: A Graduate-Level Google-Proof Q&A Benchmark.
-- **[HelloSwag](https://github.com/rowanz/hellaswag)**: HellaSwag: Can a Machine *Really* Finish Your Sentence?
+- **[HellaSwag](https://aclanthology.org/P19-1472/)**: HellaSwag: Can a Machine *Really* Finish Your Sentence?
 - **[IFEval](https://huggingface.co/datasets/google/IFEval)**: Evaluates instruction-following fidelity using verifiable instruction types and dual metrics (strict/loose).
 - **[LiveBench](https://github.com/LiveBench/LiveBench)**: A contamination-free benchmark updated regularly to prevent overfitting.
 - **[MMLU](https://github.com/hendrycks/test), [MMLU-CF](https://github.com/microsoft/MMLU-CF), [MMLU-Pro](https://github.com/TIGER-AI-Lab/MMLU-Pro)**: Measure multitask language understanding across 57 subjects; MMLU-CF ensures no data leakage, while MMLU-Pro increases difficulty.
 - **[MTEB](https://github.com/embeddings-benchmark/mteb)**: Evaluates text embedding models across multiple tasks like classification, retrieval, and clustering.
-- **[PIQA](https://github.com/rowanz/piqa)**: Assesses physical commonsense reasoning.
-- **[WinoGrande](https://github.com/rowanz/wino_grande)**: An adversarial benchmark based on Winograd schemas to test coreference resolution.
+- **[PIQA](https://github.com/ybisk/ybisk.github.io/tree/master/piqa)**: Assesses physical commonsense reasoning.
+- **[WinoGrande](https://github.com/allenai/winogrande)**: An adversarial benchmark based on Winograd schemas to test coreference resolution.
 
 Go developers can use these benchmarks to validate models accessed via APIs (e.g., OpenAI, Anthropic) using Go SDKs like `openai-go` or `anthropic-sdk-go`. Results are typically interpreted as accuracy scores or pass rates per task.
 
@@ -61,7 +61,7 @@ Mathematical reasoning benchmarks test a model’s ability to solve problems ran
 - **[MATH](https://github.com/hendrycks/math)**: A dataset of challenging mathematical problems with step-by-step solutions.
 - **[MathVista](https://github.com/lupantech/MathVista)**: Focuses on mathematical reasoning in visual contexts (e.g., charts, diagrams).
 - **[Omni-MATH](https://github.com/KbsdJames/Omni-MATH)**: Designed to assess Olympiad-level mathematical reasoning.
-- **[TAU-bench](https://github.com/sierra-research/tau-bench)**: Evaluates complex reasoning across multiple domains, including math.
+- **[TAU-bench](https://github.com/sierra-research/tau-bench)**: Evaluates how agents use tools and follow policies in simulated airline and retail conversations.
 
 These benchmarks are critical for applications involving quantitative analysis or education. Go developers can integrate them by sending prompts to LLMs via Go SDKs and parsing outputs for correctness using automated evaluators.
 
@@ -77,9 +77,9 @@ Code-related benchmarks evaluate programming capabilities, from code generation 
 - **[HumanEval](https://github.com/openai/human-eval)**: A code generation benchmark with hand-written programming problems.
 - **[LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench)**: Offers contamination-free evaluation of code generation.
 - **[MBPP](https://github.com/google-research/google-research/tree/master/mbpp)**: Crowd-sourced Python problems for entry-level programmers.
-- **[MultiPL-E](https://github.com/microsoft/MultiPL-E)**: Supports multiple programming languages in code generation evaluation.
-- **[multi-swe-bench](https://github.com/zhubowen/multi-swe-bench)**: Multilingual dataset for debugging real GitHub issues.
-- **[SWE-bench](https://github.com/zhubowen/SWE-bench)**: Evaluates LLMs on real-world software engineering bug fixes.
+- **[MultiPL-E](https://github.com/nuprl/MultiPL-E)**: Supports multiple programming languages in code generation evaluation.
+- **[multi-swe-bench](https://github.com/multi-swe-bench/multi-swe-bench)**: Multilingual dataset for debugging real GitHub issues.
+- **[SWE-bench](https://github.com/SWE-bench/SWE-bench)**: Evaluates LLMs on real-world software engineering bug fixes.
 
 Go developers can leverage these benchmarks to test AI-powered coding assistants. Tools like langchaingo or swarmgo enable building agents that interact with code repositories and execute benchmark tasks. Performance is measured using pass@k metrics or execution accuracy.
 
@@ -128,7 +128,7 @@ Evaluates models that process both text and visual inputs.
 - **[VBench](https://github.com/Vchitect/VBench)**: Comprehensive benchmark for video generation.
 - **[Video-MME](https://github.com/BradyFU/Video-MME)**: First comprehensive benchmark for multi-modal LLMs in video analysis.
 
-While Go lacks native multimodal model support, developers can integrate these benchmarks via API calls to external models (e.g., GPT-4V, Gemini). The `generative-ai-go` SDK enables interaction with Google’s multimodal models.
+Go developers can use the [Google Gen AI Go SDK](https://github.com/googleapis/go-genai) to send multimodal inputs to Gemini models for evaluation.
 
 ## Best Practices for Benchmark Selection and Execution
 
