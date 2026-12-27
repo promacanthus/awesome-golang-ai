@@ -39,6 +39,10 @@ The repository lists multiple neural network implementations, each with differen
 
 The ecosystem includes bayesian for Naive Bayesian classification and multibayes for multiclass Naive Bayesian classification. These libraries provide probabilistic approaches to classification tasks, particularly effective for text classification and other high-dimensional categorical problems.
 
+### Text Classification
+
+**[DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator)** answers a yes/no question about English text, or picks one option from a list, with a probability. The model runs offline on the CPU, inside the calling process. It is written in Rust with a C interface, not in pure Go, and is not a `go get` module: the [Go example](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples/go) calls it through cgo, and needs a C compiler, the native library for your platform and the local model bundle (about 600 MB, downloaded once with the repository's fetch script). Input is limited to 256 tokens per call.
+
 ### Recommendation Engines
 
 Several recommendation system implementations are available:
