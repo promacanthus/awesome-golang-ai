@@ -218,9 +218,7 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 ## Contributing
 
-Choose resources that help developers build AI applications or machine learning systems in Go. Include Go libraries and applications, AI services with a Go client or binding, and learning materials with Go examples.
-
-Add each resource once to the most relevant section of the English README. Keep entries alphabetical and use the format `- [Name](URL): Short description.` Explain the purpose and any essential dependencies. Update both navigation lists when categories change.
+To suggest a resource, add one entry to the most relevant section of this README. See [Contributing](CONTRIBUTING.md) for selection criteria, an example, and what to check before opening a pull request.
 
 ## License
 
