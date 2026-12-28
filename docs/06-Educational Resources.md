@@ -2,7 +2,7 @@
 
 ## Books
 
-These selections from the [book list](../README.md#books) introduce machine learning in Go through explanations and examples.
+These selections from the [book list](../README.md#books-and-examples) introduce machine learning in Go through explanations and examples.
 
 - [Machine Learning With Go](https://github.com/promacanthus/awesome-golang-ai/blob/main/books/Machine%20Learning%20with%20Go.pdf): A comprehensive guide that introduces machine learning concepts using Go. It covers basic algorithms, data preprocessing, and model evaluation, making it ideal for developers new to AI. The book includes practical examples and code snippets to help readers build their first ML models in Go.
 
@@ -13,13 +13,6 @@ These selections from the [book list](../README.md#books) introduce machine lear
 - [Go语言机器学习实战](https://book.douban.com/subject/35037170/): Another Chinese-language book that emphasizes practical applications of machine learning in Go. It covers real-world use cases and implementation strategies, making it valuable for intermediate developers looking to apply AI in production environments.
 
 These books collectively offer a strong foundation for developers at various proficiency levels, from beginners learning syntax to experienced engineers implementing complex models.
-
-## Tutorials and Foundational Knowledge
-
-The repository includes curated tutorials and foundational knowledge materials to support structured learning:
-
-- [Hands-on Reinforcement Learning](https://hrl.boyuai.com/) teaches reinforcement learning through Python notebooks. Its deep reinforcement learning examples use PyTorch.
-These tutorials are designed to bridge theoretical knowledge with practical implementation, enabling learners to build working prototypes while understanding underlying AI principles.
 
 ## Mathematical Foundations
 
@@ -59,11 +52,11 @@ For developers aiming to build production-grade AI applications, the repository 
   - [langchaingo](https://github.com/tmc/langchaingo): LangChain implementation for Go, simplifying the creation of LLM-powered applications.
 - **AI Agent Frameworks**:
   - [swarmgo](https://github.com/prathyushnallamothu/swarmgo): Allows creation of coordinated AI agents.
-  - [core](https://github.com/jpmcb/agent-api-core): A framework for building autonomous agents and one-shot workflows.
+  - [agent-api-core](https://github.com/jpmcb/agent-api-core): A framework for building autonomous agents and one-shot workflows.
   - [code-editing-agent](https://github.com/promacanthus/code-editing-agent): Example of a Go-based AI agent using DeepSeek for code editing.
 - **RAG (Retrieval-Augmented Generation)**:
   - [pachyderm](https://github.com/pachyderm/pachyderm): Tools like pachyderm support data versioning and pipeline management.
-  - [MinerU](https://github.com/opendatalab/MinerU) and [marker](https://github.com/datalab-to/marker) convert PDFs to structured formats for AI processing.
+  - Use [Huntsman](https://github.com/TulipFarm/huntsman) to collect web pages as Markdown. For PDFs, see the [external document parsers](04-RAG%20Components.md#external-document-parsers) in the RAG guide.
 - **Vector Databases**:
   - [milvus](https://github.com/milvus-io/milvus) and [weaviate](https://github.com/weaviate/weaviate) provide scalable vector search capabilities essential for semantic retrieval in RAG systems.
 
@@ -77,13 +70,12 @@ These tools enable developers to move beyond theoretical models and build scalab
 2. Practice with example code from the **Machine-Learning-With-Go** repository.
 3. Explore **golearn** and **gonum** to implement simple models like linear regression and k-means clustering.
 4. Build a basic neural network using **gobrain** or **go-deep**.
-5. Complete the **Hands-on Reinforcement Learning** tutorial to understand agent-based AI.
 
 ### For Experts
 
 1. Study **gorgonia** and **spago** to understand low-level ML framework design.
 2. Implement custom algorithms using **gosl** for numerical computing.
-3. Develop AI agents using **swarmgo** and **core**.
+3. Develop AI agents using **swarmgo** and **agent-api-core**.
 4. Integrate LLMs via **langchaingo** and **go-openai** into microservices.
 5. Optimize performance using **gonum** and **sparse** for large-scale data processing.
 
@@ -102,8 +94,8 @@ To foster team-wide expertise in Go-based AI development, organizations can leve
 
 - **Structured Curriculum**: Use the "Machine Learning With Go" book as a core text for internal training programs. Assign chapters weekly with coding exercises using **golearn** and **gonum**.
 - **Code Reviews and Pair Programming**: Encourage teams to study open-source implementations like **gorgonia** and **spago** during code reviews. This promotes deep understanding of architectural patterns and best practices.
-- **Hackathons and Challenges**: Organize internal competitions using benchmarks like SWE-bench or HumanEval to solve real-world coding problems with AI agents.
+- **Hackathons and Challenges**: Have teams build coding agents in Go and compare how well they resolve the same set of issues in a sample project.
 - **Knowledge Sharing**: Host regular sessions where team members present on specific libraries (e.g., CloudForest for decision trees or eaopt for evolutionary algorithms).
-- **Project-Based Learning**: Assign teams to build complete AI applications, such as a document processing pipeline using MinerU, pachyderm, and ollama, reinforcing full-stack AI development skills.
+- **Project-Based Learning**: Assign teams to build complete AI applications, such as a document processing pipeline using Huntsman, Pachyderm, and Ollama, reinforcing full-stack AI development skills.
 
 By combining theoretical resources with practical projects, teams can systematically build expertise in Go-specific AI programming.

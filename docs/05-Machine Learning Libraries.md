@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Go programming language offers a growing ecosystem of machine learning libraries that leverage its strengths in concurrency, performance, and system-level programming. This guide explores how [general machine learning libraries](../README.md#general-machine-learning-libraries) and specialized tools support numerical computing, statistical analysis, and model training in Go. It also examines their performance characteristics.
+The Go programming language offers a growing ecosystem of machine learning libraries that leverage its strengths in concurrency, performance, and system-level programming. This guide explores how [general machine learning libraries](../README.md#general-libraries) and specialized tools support numerical computing, statistical analysis, and model training in Go. It also examines their performance characteristics.
 
 ## General Machine Learning Frameworks
 

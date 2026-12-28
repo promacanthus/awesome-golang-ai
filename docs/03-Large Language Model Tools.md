@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This guide explores how Go developers build and deploy applications with large language models (LLMs). It covers GPT integrations, ChatGPT apps, agent frameworks, provider SDKs, and developer tools from the [LLM tools list](../README.md#large-language-model).
+This guide explores how Go developers build and deploy applications with large language models (LLMs). It covers GPT integrations, ChatGPT apps, agent frameworks, provider SDKs, and developer tools from the [LLM tools list](../README.md#llm-development).
 
 ## GPT Integrations
 
@@ -26,7 +26,7 @@ Agent frameworks in Go enable the creation of autonomous systems capable of inte
 
 [orra](https://github.com/orra-dev/orra) offers resilience for AI agent workflows, addressing the challenge of maintaining reliable operation in complex agent systems. This tool is essential for production environments where agent workflows must handle failures gracefully and maintain state consistency.
 
-[core](https://github.com/jpmcb/agent-api-core) is a fast, agnostic, and powerful Go AI framework designed for one-shot workflows and building autonomous agents. It supports integration with various LLM providers, making it a flexible choice for developers who need to work with multiple language model services.
+[agent-api-core](https://github.com/jpmcb/agent-api-core) is a fast, agnostic, and powerful Go AI framework designed for one-shot workflows and building autonomous agents. It supports integration with various LLM providers, making it a flexible choice for developers who need to work with multiple language model services.
 
 [Eino](https://github.com/cloudwego/eino) is a Go framework for building LLM applications.
 
@@ -34,7 +34,7 @@ Agent frameworks in Go enable the creation of autonomous systems capable of inte
 
 [quilzo](https://github.com/quilzo/quilzo) is a self-hosted control plane for AI agents, written with the Go standard library only. Each agent's declaration (capabilities, content it may read, budget, autonomy) is enforced at one gate whichever model decides, alongside an OpenAI-compatible model gateway with PII masking, an MCP server and governed MCP gateway, A2A 1.0, and run receipts provable against a signed log.
 
-[kodama](https://github.com/optimiware/kodama) is an API-first, multi-tenant software factory written in Go (Apache-2.0) that runs sequential container pipelines and AI coding agents (Claude Code, OpenCode, Codex, Pi) on Podman 5 or Kubernetes Jobs. It exposes REST and Streamable HTTP MCP JSON-RPC edges (`kodactl mcp install`), an external MCP proxy, an OpenAI-compatible model gateway, gitolite-style Git access control, and human-in-the-loop role inbox approvals.
+[Kodema](https://github.com/optimiware/kodema) runs coding agents in container pipelines on Podman or Kubernetes. Teams can pause a pipeline for human approval and connect agents over MCP. For example, `kodema mcp install claude` configures the integration for Claude Code.
 
 [jargo](https://github.com/gojargo/jargo) is a Go framework for real-time voice AI agents. It runs streaming STT, LLM and TTS pipelines or speech-to-speech models over WebRTC (Pion), WebSocket, LiveKit and telephony transports (Twilio, Telnyx, Plivo, Exotel), with turn-taking, barge-in and integrations for 50+ providers.
 

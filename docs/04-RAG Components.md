@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Retrieval-Augmented Generation (RAG) is a powerful architectural pattern that enhances the accuracy and reliability of Large Language Models (LLMs) by integrating external knowledge sources during inference. This guide explains how [RAG components](../README.md#rag-retrieval-augmented-generation) fit together in a Go application, from document parsing and data versioning to embeddings and vector search.
+Retrieval-Augmented Generation (RAG) is a powerful architectural pattern that enhances the accuracy and reliability of Large Language Models (LLMs) by integrating external knowledge sources during inference. This guide explains how [RAG components](../README.md#retrieval-augmented-generation) fit together in a Go application, from document parsing and data versioning to embeddings and vector search.
 
 ## RAG Architecture Overview
 
@@ -12,19 +12,18 @@ Retrieval-Augmented Generation (RAG) architecture combines the generative capabi
 
 ## Document Parsers
 
-Document parsers are responsible for extracting text content from various file formats and converting them into a structured format suitable for downstream processing in RAG pipelines. These tools handle the complexities of different document structures, formatting, and encoding to ensure high-fidelity text extraction. In the Go ecosystem, while there are limited native document parsing libraries specifically for RAG, several powerful tools can be integrated into Go applications. The repository lists several document parsing tools, though many are implemented in other languages like Python. For Go applications, developers can either use these tools via subprocess calls or look for Go-native alternatives that provide similar functionality.
+For web pages, [Huntsman](https://github.com/TulipFarm/huntsman) provides a Go service that returns Markdown through a Firecrawl-compatible API. For PDFs and office documents, a Go application can run an external parser as a subprocess or call a parsing service over HTTP.
 
-### Prominent Document Parsing Tools
+### External document parsers
 
-- **[markitdown](https://github.com/microsoft/markitdown)**: A Python tool for converting various file and office documents to Markdown format, preserving structural elements and formatting.
-- **[MinerU](https://github.com/opendatalab/MinerU)**: A high-quality tool for converting PDF documents to Markdown and JSON formats, maintaining document structure and metadata.
-- **[docling](https://github.com/docling-project/docling)**: A document processing tool designed to prepare documents for generative AI applications, handling various document types and formats.
-- **[marker](https://github.com/datalab-to/marker)**: A fast and accurate tool for converting PDF files to Markdown and JSON with high precision in text extraction and layout preservation.
-- **[Huntsman](https://github.com/TulipFarm/huntsman)**: Self-hosted web scraper written in Go that converts any web page into Markdown for LLMs, with a Firecrawl-compatible /v1/scrape endpoint.
+These Python tools can supply Markdown or structured data to a Go indexing pipeline:
 
-These document parsers play a crucial role in the initial stage of RAG pipelines by transforming unstructured or semi-structured documents into clean, structured text that can be effectively processed and indexed. The choice of parser depends on the specific document types being processed and the required output format for downstream components.
+- [MarkItDown](https://github.com/microsoft/markitdown) converts office documents and other files to Markdown.
+- [MinerU](https://github.com/opendatalab/MinerU) extracts text and layout information from PDFs into Markdown or JSON.
+- [Docling](https://github.com/docling-project/docling) converts documents locally or through the Docling Serve API.
+- [Marker](https://github.com/datalab-to/marker) converts PDFs to Markdown or JSON while preserving layout information.
 
-### Pipeline and Data Versioning Tools
+## Pipeline and Data Versioning Tools
 
 Pipeline and data versioning tools provide the infrastructure for managing the data flow and version control in RAG systems, ensuring reproducibility, traceability, and reliability of the knowledge retrieval process. These tools are essential for production-grade RAG applications where data evolves over time and maintaining historical versions is critical for auditing and debugging. They enable systematic processing of documents through various stages of the RAG pipeline while tracking changes and dependencies.
 
@@ -34,19 +33,9 @@ Pachyderm is a prominent data-centric pipeline and data versioning tool listed i
 
 Pachyderm integrates well with various data processing frameworks and can be used to orchestrate the entire RAG pipeline, from document ingestion and parsing to chunking, embedding generation, and storage in vector databases. Its container-based architecture allows for easy integration of different processing components, including those written in Go, making it a flexible choice for building robust RAG systems.
 
-## Embedding Libraries and Benchmarks
+## Embeddings
 
-Embedding libraries and benchmarks are critical components in RAG systems, responsible for converting text into numerical vector representations that capture semantic meaning. These embeddings enable similarity search in vector databases, allowing the system to find relevant document chunks based on semantic similarity rather than exact keyword matching. While the repository doesn't list specific Go libraries for generating embeddings, it includes important benchmarks that help evaluate and compare embedding models.
-
-### [MTEB (Massive Text Embedding Benchmark)](https://github.com/embeddings-benchmark/mteb)
-
-MTEB is an open-source benchmarking framework for evaluating and comparing text embedding models across eight tasks, including classification, retrieval, and clustering, using 58 datasets in 112 languages. It provides standardized performance metrics that help developers select the most appropriate embedding models for their specific use cases. When implementing RAG systems in Go, developers can use MTEB to evaluate different embedding models and choose those that perform best on tasks relevant to their application domain.
-
-### [BRIGHT Benchmark](https://github.com/xlang-ai/BRIGHT)
-
-BRIGHT is a challenging benchmark for reasoning-intensive retrieval, featuring 12 diverse datasets across domains like mathematics, code, and biology. It evaluates retrieval models on complex, context-rich queries that require logical inference, making it particularly relevant for RAG systems that need to handle sophisticated user queries. By using BRIGHT to evaluate embedding models, developers can ensure their RAG systems are capable of retrieving relevant information for complex, multi-step reasoning tasks.
-
-For Go implementations, developers typically integrate with embedding models through APIs (such as OpenAI, Google Generative AI, or local models via Ollama) rather than implementing embedding generation directly in Go. The repository lists several tools that facilitate this integration, including SDKs for various LLM providers.
+Embedding models convert document chunks and queries into vectors. A Go application can request embeddings through a provider SDK or a local service such as Ollama. Use the same embedding model for indexing and querying so that the vectors can be compared.
 
 ## Vector Databases
 
@@ -96,7 +85,7 @@ This section outlines a conceptual end-to-end RAG implementation using Go and th
 
 The implementation would typically involve:
 
-1. Using a document parser like MinerU or marker to extract text from various document formats
+1. Using a document parser like MinerU or Marker to extract text from various document formats
 2. Processing the extracted text with a Go application that chunks the content into manageable segments
 3. Using an embedding service (via API or local model) to convert text chunks into vector embeddings
 4. Storing the embeddings and associated metadata in a vector database like Milvus or Weaviate
