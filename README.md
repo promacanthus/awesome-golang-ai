@@ -32,9 +32,8 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 - [anthropic-sdk-go](https://github.com/anthropics/anthropic-sdk-go): Official Go SDK for sending messages and streaming responses from Claude.
 - [cohere-go](https://github.com/cohere-ai/cohere-go): Official Go client for Cohere APIs, including text generation, embeddings, and reranking.
 - [deepseek-go](https://github.com/cohesion-org/deepseek-go): Community Go client for DeepSeek with support for other providers and local models through Ollama.
-- [generative-ai-go](https://github.com/google/generative-ai-go): Deprecated Google AI Go SDK, superseded by `go-genai` for new projects.
 - [go-anthropic](https://github.com/liushuangls/go-anthropic): Community Go client for sending messages to Claude through the Anthropic API.
-- [go-genai](https://github.com/googleapis/go-genai): Official Google Gen AI SDK for accessing Gemini models from Go.
+- [go-genai](https://github.com/googleapis/go-genai): Official Google Gen AI SDK for Gemini in Go. Migrate from the deprecated `generative-ai-go` SDK to `google.golang.org/genai`.
 - [go-openai](https://github.com/sashabaranov/go-openai): Community Go client for OpenAI chat, image generation, and audio APIs.
 - [gollm](https://github.com/teilomillet/gollm): Provides a common Go interface for model providers and reusable prompt templates.
 - [magic-hour-go](https://github.com/magichourhq/magic-hour-go): Official Go SDK for generating and editing video, images, and audio with Magic Hour.
@@ -51,23 +50,23 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 ### Agents and workflows
 
 - [agent-sdk-go](https://github.com/pontus-espe/agent-sdk-go): Go framework for building agents that call functions and hand off tasks to other agents.
-- [AgenticGoKit](https://github.com/kunalkushwaha/AgenticGoKit): Event-driven Go framework for agents with MCP tool discovery and tracing.
+- [AgenticGoKit](https://github.com/AgenticGoKit/AgenticGoKit): Event-driven Go framework for agents with MCP tool discovery and tracing.
 - [anyi](https://github.com/jieliu2000/anyi): Builds agent workflows with a common interface for model providers and validation of model outputs.
 - [golem](https://github.com/abubakarsiddik31/golem): Uses Go generics to type agent dependencies and outputs, with built-in MCP support.
 - [harness9](https://github.com/ZhangShenao/harness9): Embeddable Go runtime that turns functions into agent tools and streams typed events during execution.
 - [jargo](https://github.com/gojargo/jargo): Builds real-time voice agents with turn detection and interruption handling over WebRTC, WebSocket, and telephony.
 - [Kodema](https://github.com/optimiware/kodema): Runs coding agents in container pipelines with human approval steps and MCP integration.
 - [mempher](https://github.com/gojargo/mempher): Stores long-term agent memories in PostgreSQL and combines full-text search with vector retrieval using pgvector.
-- [orra](https://github.com/orra-dev/orra): Plans and executes agent workflows across services with recovery from failed steps.
-- [quilzo](https://github.com/quilzo/quilzo): Self-hosted control plane that enforces agent permissions and budgets and records each run in a signed log.
+- [orra](https://github.com/orra-dev/orra): Archived Go workflow engine that shows how agents recover from failed steps across services.
+- [quilzo](https://github.com/quilzo/quilzo): Uses an AI agent to build and operate web apps with human approvals and a signed audit log.
 - [swarmgo](https://github.com/prathyushnallamothu/swarmgo): Coordinates multiple agents that share tasks and hand off execution.
 
 ### Model implementations and local inference
 
 - [go-attention](https://github.com/takara-ai/go-attention): Implements attention mechanisms and a transformer in pure Go for studying model architecture.
 - [gpt-go](https://github.com/zakirullin/gpt-go): Implements a small GPT model from scratch in Go and trains it on books by Jules Verne.
-- [GPT4All Go bindings](https://github.com/nomic-ai/gpt4all/tree/41c9013fa46a194b3e4fee6ced1b9d1b65e177ac/gpt4all-bindings/golang): Go bindings for loading local models and running inference with the GPT4All native backend.
-- [llama.go](https://github.com/gotzmann/llama.go): Pure Go implementation of LLaMA inference inspired by llama.cpp.
+- [GPT4All Go bindings](https://github.com/nomic-ai/gpt4all/tree/41c9013fa46a194b3e4fee6ced1b9d1b65e177ac/gpt4all-bindings/golang): Historical Go bindings for local inference, removed from the main branch. This snapshot requires a matching `libgpt4all.a` and model file.
+- [llama.go](https://github.com/gotzmann/llama.go): Early implementation of LLaMA inference in pure Go that requires weights converted to its `.bin` format.
 - [LocalAI](https://github.com/mudler/LocalAI): Serves local text, image, and audio models through an OpenAI-compatible API.
 - [Ollama](https://github.com/ollama/ollama): Downloads and runs models locally through a command-line interface or HTTP API.
 
@@ -79,12 +78,12 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 ### Applications and CLI tools
 
+- [aflare](https://github.com/alib8b8/aflare): Formerly `llm-box`, this Go CLI runs local AI workflows defined in YAML.
 - [chatgpt-telegram](https://github.com/m1guelpf/chatgpt-telegram): Go bot that connects Telegram to ChatGPT using a Telegram bot token and an authenticated ChatGPT session.
 - [code-editing-agent](https://github.com/promacanthus/code-editing-agent): Demonstrates how a Go agent uses DeepSeek to edit source files.
 - [Fabric](https://github.com/danielmiessler/fabric): Applies reusable prompt templates to text from the command line.
-- [feishu-openai](https://github.com/ConnectAI-E/feishu-openai): Connects Feishu (Lark) to OpenAI for chat, image generation, and speech transcription.
+- [feishu-openai](https://github.com/ConnectAI-E/feishu-openai): Historical Go example connecting Feishu (Lark) to OpenAI for chat, image generation, and speech transcription.
 - [jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins): Go CLI and agent skill for running Jenkins builds, diagnosing failures, and verifying artifacts.
-- [llm-box](https://github.com/alib8b8/llm-box): Terminal application for defining and running multi-provider model workflows from YAML files.
 
 ## Model Context Protocol
 
@@ -101,7 +100,7 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 ### Data ingestion and knowledge bases
 
-- [embedding-knowledge-base](https://pkg.go.dev/github.com/webws/embedding-knowledge-base): Local knowledge base that uses OpenAI embeddings and Qdrant to answer questions about imported documents.
+- [embedding-knowledge-base](https://pkg.go.dev/github.com/webws/embedding-knowledge-base): Historical Go module for answering questions about documents using OpenAI embeddings and Qdrant. The upstream repository is no longer publicly accessible.
 - [Huntsman](https://github.com/TulipFarm/huntsman): Go web scraper that converts pages to Markdown through a Firecrawl-compatible API.
 - [Pachyderm](https://github.com/pachyderm/pachyderm): Tracks dataset versions and runs containerized pipelines for repeatable document processing and indexing.
 
@@ -122,7 +121,7 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 ### General libraries
 
-- [go-datamining](https://github.com/vly/go-datamining): Implements similarity measures, recommendation algorithms, and decision trees for data mining in Go.
+- [go-datamining](https://github.com/vly/go-datamining): Early Go examples of similarity measures, recommendation algorithms, and decision trees.
 - [GoLearn](https://github.com/sjwhitworth/golearn): Provides datasets, classifiers, and evaluation tools for building machine learning pipelines in Go.
 - [goml](https://github.com/cdipaolo/goml): Supports online learning so models can update as new observations arrive.
 - [Gorgonia](https://github.com/gorgonia/gorgonia): Builds computation graphs and computes gradients automatically for training models in Go.
@@ -142,18 +141,18 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 - [GoMLX](https://github.com/gomlx/gomlx): Go framework for accelerated tensor computation, model training, and inference.
 - [gosom](https://github.com/milosgajdos/gosom): Trains self-organizing maps to group similar observations on a grid.
 - [milosgajdos/go-neural](https://github.com/milosgajdos/go-neural): Implements a feedforward classifier with network architectures configurable through YAML.
-- [neurgo](https://github.com/tleyden/neurgo): Provides feedforward and recurrent networks with training handled by separate modules.
+- [neurgo](https://github.com/tleyden/neurgo): Archived library that models neurons as goroutines communicating over channels. Training requires a separate module.
 - [NOX73/go-neural](https://github.com/NOX73/go-neural): Builds multilayer networks with configurable layer sizes and saves trained weights to disk.
 - [sausheong/gonn](https://github.com/sausheong/gonn): Walks through building a simple neural network from scratch in Go.
-- [TensorFlow Go bindings](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/go): Go bindings for running TensorFlow computation graphs through the TensorFlow C library.
+- [TensorFlow Go bindings](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/go): Runs computation graphs through the TensorFlow C library. The Go API is unstable, and the community maintains the installation guide.
 
 ### Natural language processing
 
 - [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator): Answers yes/no and multiple-choice questions about English text offline. The [Go example](https://github.com/CarlFreeAiEngineer/DecisionGator/tree/main/examples/go) requires cgo, a native library, and a separate model bundle (~600 MB).
-- [jiagu](https://github.com/bububa/jiagu): Processes Chinese text with word segmentation, part-of-speech tagging, and named entity recognition.
+- [jiagu](https://github.com/bububa/jiagu): Segments Chinese text, tags parts of speech, and recognizes named entities. Use Git LFS to fetch the model and data files.
 - [lingua-go](https://github.com/pemistahl/lingua-go): Detects languages in short passages and texts that mix multiple languages.
 - [nlp](https://github.com/james-bowman/nlp): Uses statistical text representations to find documents with similar meanings.
-- [Olivia](https://github.com/olivia-ai/olivia): Go chatbot that uses a neural network to recognize user intent.
+- [Olivia](https://github.com/olivia-ai/olivia): Archived Go chatbot that demonstrates how a neural network classifies user intent.
 - [tokenizer](https://github.com/sugarme/tokenizer): Converts text into model inputs using tokenization pipelines written in Go.
 
 ### Computer vision and image processing
@@ -167,14 +166,14 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 - [godist](https://github.com/e-dard/godist): Implements continuous and discrete probability distributions and their statistical properties.
 - [Gonum](https://github.com/gonum/gonum): Provides matrix operations, statistical functions, and optimization routines for implementing machine learning algorithms.
-- [gosl](https://github.com/cpmech/gosl): Go library for numerical integration, optimization, and linear algebra. Its linear algebra package uses cgo to link OpenBLAS and LAPACKE.
+- [gosl](https://github.com/cpmech/gosl): Go library for numerical integration, optimization, and linear algebra, now in maintenance mode. Its linear algebra package uses cgo with OpenBLAS and LAPACKE.
 - [sparse](https://github.com/james-bowman/sparse): Stores and processes sparse matrices for datasets with many zero values.
 - [stats](https://github.com/montanaflynn/stats): Computes descriptive statistics such as means, medians, and percentiles from numeric samples.
 
 ### DataFrames
 
 - [dataframe-go](https://github.com/rocketlaunchr/dataframe-go): Supports tabular data exploration and preparation for statistical analysis and machine learning.
-- [gota](https://github.com/go-gota/gota): Provides DataFrames and series for filtering, joining, and reshaping training data.
+- [gota](https://github.com/go-gota/gota): Archived Go library providing DataFrames and series for filtering, joining, and reshaping training data.
 - [qframe](https://github.com/tobgu/qframe): Provides immutable DataFrames for filtering and transforming data while preserving the original dataset.
 
 ### Classification and regression
@@ -184,7 +183,7 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 - [hector](https://github.com/xlvector/hector): Trains binary classifiers using logistic regression, decision tree ensembles, and neural networks.
 - [multibayes](https://github.com/lytics/multibayes): Uses naive Bayes to assign multiple labels to a single document.
 - [regression](https://github.com/sajari/regression): Fits linear regression models with multiple predictors and estimates values for new observations.
-- [ridge](https://pkg.go.dev/github.com/promacanthus/ridge): Implements ridge regression to fit linear models with L2 regularization.
+- [ridge](https://pkg.go.dev/github.com/promacanthus/ridge): Historical Go module for fitting linear models with L2 regularization. The upstream repository is no longer publicly accessible.
 
 ### Clustering and anomaly detection
 
