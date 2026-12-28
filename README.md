@@ -212,9 +212,9 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 - [Go Machine Learning Projects (code)](https://github.com/PacktPublishing/Go-Machine-Learning-Projects): Companion code for the book’s hands-on projects in data analysis and machine learning with Go.
 - [Go语言机器学习实战](https://book.douban.com/subject/35037170/): Chinese-language book on applying machine learning techniques to practical projects in Go.
-- [Machine Learning With Go](https://github.com/promacanthus/awesome-golang-ai/blob/main/books/Machine%20Learning%20with%20Go.pdf): English-language book covering data preparation, predictive modeling, and model evaluation in Go.
-- [Machine Learning With Go (code)](https://github.com/promacanthus/Machine-Learning-With-Go): Companion repository with Go source code organized by chapter for Machine Learning With Go.
-- [机器学习：Go语言实现](https://github.com/promacanthus/awesome-golang-ai/blob/main/books/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%20Go%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0.pdf): Chinese-language book explaining how to implement machine learning algorithms in Go.
+- [Machine Learning With Go](https://www.packtpub.com/en-us/product/machine-learning-with-go-9781785882104): Covers data preparation, predictive modeling, and model evaluation in Go (first edition, ISBN 9781785882104).
+- [Machine Learning With Go (code)](https://github.com/promacanthus/Machine-Learning-With-Go): Community fork of Packt’s chapter examples with a Go 1.20 module and compatibility fixes.
+- [机器学习：Go语言实现](https://www.aijiaocai.com/textbook/details?textbook_id=715790): Catalog record for the Chinese translation of Machine Learning With Go, covering data preparation and model training (ISBN 9787111609797).
 
 ## Contributing
 
