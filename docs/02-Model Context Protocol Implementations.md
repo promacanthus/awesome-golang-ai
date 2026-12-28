@@ -15,6 +15,7 @@ The core components related to Model Context Protocol in this repository are thr
 - **[gateway](https://github.com/centralmind/gateway)**: A universal MCP server specifically optimized for databases and AI agents, acting as a middleware layer between LLMs and data backends.
 - **[hindsight-go-port](https://github.com/nkopylov/hindsight-go-port)**: An unofficial Go port of the Hindsight agent memory server. It gives agents long-term memory (retain, recall, reflect) and knowledge banks for documents through MCP tools over Streamable HTTP, on Postgres with pgvector.
 - **[diasso-scan](https://github.com/diasso-dev/diasso-scan)**: A CLI that also runs as a stdio MCP server (`diasso-scan mcp`). An agent can ask which AI providers a repo sends data to and get the answer with file and line, plus a draft subprocessor table.
+- **[veida-mcp-go](https://github.com/Kirandai/veida-mcp-go)**: Zero-dependency Go client for [Veida AI](https://veida.ai/) hosted Streamable HTTP MCP (`https://veida.ai/api/mcp`) and OpenAI-compatible `/api/v1` image generation across 14 models including [Seedream 5.5](https://veida.ai/image/seedream-5-5), GPT Image 2.6, and Nano Banana 3.
 
 These components are not part of the local repository but are external projects referenced for their relevance to Go-based AI development using MCP.
 
