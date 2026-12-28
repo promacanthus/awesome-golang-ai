@@ -7,7 +7,7 @@
 
 [English](README.md) | [中文](README-zh.md)
 
-A curated collection of AI and machine learning libraries, frameworks, tools, and practical guides for Go developers.
+A curated list of AI and machine learning libraries, frameworks, tools, and books for Go developers.
 
 ## Contents
 
@@ -23,11 +23,9 @@ A curated collection of AI and machine learning libraries, frameworks, tools, an
   - [Classification and regression](#classification-and-regression) · [Clustering and anomaly detection](#clustering-and-anomaly-detection)
   - [Recommender systems](#recommender-systems) · [Evolutionary algorithms](#evolutionary-algorithms)
 - [Books and examples](#books-and-examples)
-- [Guides](#guides) · [Contributing](#contributing) · [License](#license)
+- [Contributing](#contributing) · [License](#license)
 
 ## LLM development
-
-[Guide to LLM development](docs/03-Large%20Language%20Model%20Tools.md)
 
 ### Model APIs and SDKs
 
@@ -90,7 +88,7 @@ A curated collection of AI and machine learning libraries, frameworks, tools, an
 
 ## Model Context Protocol
 
-[Guide to MCP implementations](docs/02-Model%20Context%20Protocol%20Implementations.md) · [Protocol overview](https://modelcontextprotocol.io/introduction)
+[Protocol overview](https://modelcontextprotocol.io/introduction)
 
 - [CentralMind Gateway](https://github.com/centralmind/gateway): Exposes database queries as MCP tools that agents can call.
 - [diasso-scan](https://github.com/diasso-dev/diasso-scan): CLI and MCP server that locates calls to AI providers and models by file and line number.
@@ -100,8 +98,6 @@ A curated collection of AI and machine learning libraries, frameworks, tools, an
 - [mcp-golang](https://github.com/metoro-io/mcp-golang): Go library for exposing functions as tools on an MCP server.
 
 ## Retrieval-augmented generation
-
-[Guide to RAG components](docs/04-RAG%20Components.md)
 
 ### Data ingestion and knowledge bases
 
@@ -123,8 +119,6 @@ A curated collection of AI and machine learning libraries, frameworks, tools, an
 - [Qdrant Go client](https://github.com/qdrant/go-client): Go client for storing and searching vectors in Qdrant with payload filters.
 
 ## Machine learning
-
-[Guide to machine learning libraries](docs/05-Machine%20Learning%20Libraries.md)
 
 ### General libraries
 
@@ -216,27 +210,17 @@ A curated collection of AI and machine learning libraries, frameworks, tools, an
 
 ## Books and examples
 
-[Guide to learning resources](docs/06-Educational%20Resources.md)
-
 - [Go Machine Learning Projects (code)](https://github.com/PacktPublishing/Go-Machine-Learning-Projects): Companion code for the book’s hands-on projects in data analysis and machine learning with Go.
 - [Go语言机器学习实战](https://book.douban.com/subject/35037170/): Chinese-language book on applying machine learning techniques to practical projects in Go.
 - [Machine Learning With Go](https://github.com/promacanthus/awesome-golang-ai/blob/main/books/Machine%20Learning%20with%20Go.pdf): English-language book covering data preparation, predictive modeling, and model evaluation in Go.
 - [Machine Learning With Go (code)](https://github.com/promacanthus/Machine-Learning-With-Go): Companion repository with Go source code organized by chapter for Machine Learning With Go.
 - [机器学习：Go语言实现](https://github.com/promacanthus/awesome-golang-ai/blob/main/books/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%20Go%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0.pdf): Chinese-language book explaining how to implement machine learning algorithms in Go.
 
-## Guides
-
-- [Large Language Model Tools](docs/03-Large%20Language%20Model%20Tools.md) — Explore provider SDKs, agent frameworks, and developer tools.
-- [Model Context Protocol Implementations](docs/02-Model%20Context%20Protocol%20Implementations.md) — Explore MCP clients and servers in Go and troubleshoot connections.
-- [RAG Components](docs/04-RAG%20Components.md) — Follow a document from parsing and embedding through retrieval and generation.
-- [Machine Learning Libraries](docs/05-Machine%20Learning%20Libraries.md) — Explore numerical computing, model training, and inference in Go.
-- [Educational Resources](docs/06-Educational%20Resources.md) — Plan a learning path with books, code examples, and hands-on projects.
-
 ## Contributing
 
-Choose resources that help developers build AI applications or machine learning systems in Go. Include Go libraries and applications, AI services with a Go client or binding, and learning materials with Go examples. External tools used in a specific workflow can be explained in the relevant guide.
+Choose resources that help developers build AI applications or machine learning systems in Go. Include Go libraries and applications, AI services with a Go client or binding, and learning materials with Go examples.
 
-Add each resource once to the most relevant section of the English README. Keep entries alphabetical and use the format `- [Name](URL): Short description.` Explain the purpose and any essential dependencies. Update both navigation lists when categories change. Guides can cover selected resources in more depth.
+Add each resource once to the most relevant section of the English README. Keep entries alphabetical and use the format `- [Name](URL): Short description.` Explain the purpose and any essential dependencies. Update both navigation lists when categories change.
 
 ## License
 

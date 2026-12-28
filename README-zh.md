@@ -2,7 +2,7 @@
 
 [English](README.md) | [中文](README-zh.md)
 
-这里收录面向 Go 开发者的 AI 与机器学习资源和实用指南。[完整资源清单](README.md#contents)和指南正文均为英文。
+这里精选了面向 Go 开发者的 AI 与机器学习库、框架、工具和书籍。下方分类链接指向[英文完整资源清单](README.md#contents)。
 
 ## 资源分类
 
@@ -18,11 +18,3 @@
   - [分类与回归](README.md#classification-and-regression) · [聚类与异常检测](README.md#clustering-and-anomaly-detection)
   - [推荐系统](README.md#recommender-systems) · [进化算法](README.md#evolutionary-algorithms)
 - [书籍与配套代码](README.md#books-and-examples)
-
-## 精选指南
-
-- [大语言模型开发工具](docs/03-Large%20Language%20Model%20Tools.md)
-- [模型上下文协议（MCP）的 Go 实现](docs/02-Model%20Context%20Protocol%20Implementations.md)
-- [检索增强生成（RAG）组件](docs/04-RAG%20Components.md)
-- [机器学习库](docs/05-Machine%20Learning%20Libraries.md)
-- [学习资源与学习路径](docs/06-Educational%20Resources.md)
