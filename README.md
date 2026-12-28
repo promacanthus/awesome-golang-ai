@@ -38,13 +38,13 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 - [gollm](https://github.com/teilomillet/gollm): Provides a common Go interface for model providers and reusable prompt templates.
 - [magic-hour-go](https://github.com/magichourhq/magic-hour-go): Official Go SDK for generating and editing video, images, and audio with Magic Hour.
 - [openai-go](https://github.com/openai/openai-go): Official Go SDK for calling the OpenAI API and streaming model responses.
-- [volcengine-go-sdk](https://github.com/volcengine/volcengine-go-sdk): Official Volcengine Go SDK with an `arkruntime` client for model inference through Ark.
+- [volcengine-go-sdk](https://github.com/volcengine/volcengine-go-sdk/tree/master/service/arkruntime): Official Volcengine Go SDK with an `arkruntime` client for model inference through Ark.
 
 ### Application frameworks
 
 - [agent-api-core](https://github.com/jpmcb/agent-api-core): Go framework for single-step requests and autonomous agents across multiple model providers.
 - [Eino](https://github.com/cloudwego/eino): Go framework for composing models, retrievers, and tools into chains and graphs.
-- [Genkit](https://github.com/genkit-ai/genkit): Framework with a Go SDK for building, tracing, and evaluating AI workflows across model providers.
+- [Genkit](https://github.com/genkit-ai/genkit/tree/main/go): Framework with a Go SDK for building, tracing, and evaluating AI workflows across model providers.
 - [langchaingo](https://github.com/tmc/langchaingo): Go implementation of LangChain for composing model calls, retrieval steps, and tools.
 
 ### Agents and workflows
@@ -106,7 +106,7 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 ### Vector storage and search
 
-- [Chroma](https://github.com/chroma-core/chroma): Vector database for retrieving documents by similarity through a community Go client.
+- [Chroma](https://github.com/chroma-core/chroma): Vector database for retrieving documents by similarity through a [community Go client](https://github.com/amikos-tech/chroma-go).
 - [Milvus](https://github.com/milvus-io/milvus): Vector database for approximate nearest neighbor search across large collections of embeddings.
 - [TiDB](https://github.com/pingcap/tidb): Distributed SQL database that supports vector similarity search alongside relational queries.
 - [Weaviate](https://github.com/weaviate/weaviate): Vector database that combines similarity search with filters on object properties.
@@ -210,7 +210,7 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 ## Books and examples
 
 - [Go Machine Learning Projects (code)](https://github.com/PacktPublishing/Go-Machine-Learning-Projects): Companion code for the book’s hands-on projects in data analysis and machine learning with Go.
-- [Go语言机器学习实战](https://book.douban.com/subject/35037170/): Chinese-language book on applying machine learning techniques to practical projects in Go.
+- [Go语言机器学习实战](https://book.douban.com/subject/35037170/): Chinese translation of Go Machine Learning Projects, with examples of house price prediction, spam filtering, and face detection.
 - [Machine Learning With Go](https://www.packtpub.com/en-us/product/machine-learning-with-go-9781785882104): Covers data preparation, predictive modeling, and model evaluation in Go (first edition, ISBN 9781785882104).
 - [Machine Learning With Go (code)](https://github.com/promacanthus/Machine-Learning-With-Go): Community fork of Packt’s chapter examples with a Go 1.20 module and compatibility fixes.
 - [机器学习：Go语言实现](https://www.aijiaocai.com/textbook/details?textbook_id=715790): Catalog record for the Chinese translation of Machine Learning With Go, covering data preparation and model training (ISBN 9787111609797).

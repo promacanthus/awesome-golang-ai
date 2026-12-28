@@ -14,6 +14,8 @@ Choose resources that directly help developers build AI applications or machine 
 
 Leave out general benchmarks, standalone datasets, promotional pages, and tools without a concrete Go use case. There is no minimum star count, project age, or release frequency.
 
+Keep archived or historical projects when they still teach a useful technique. Note their status and explain what readers can learn from them. If a deprecated project has an official replacement, list the replacement instead and mention how to migrate from the old project.
+
 ## Add an entry
 
 1. Search the list for the project name, repository, and Go module path. List a resource once, in the section where readers are most likely to look for it.
