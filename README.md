@@ -75,6 +75,8 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 **[harness9](https://github.com/ZhangShenao/harness9)** — Embeddable Go runtime that turns functions into agent tools and streams typed events during execution.
 
+**[HobStack](https://github.com/HobStack/hobstack)** — Go application that runs teams of Claude Code agents from a local browser task board; requires a logged-in Claude Code CLI.
+
 **[jargo](https://github.com/gojargo/jargo)** — Builds real-time voice agents with turn detection and interruption handling over WebRTC, WebSocket, and telephony.
 
 **[Kodema](https://github.com/optimiware/kodema)** — Runs coding agents in container pipelines with human approval steps and MCP integration.
