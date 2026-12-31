@@ -111,6 +111,8 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 **[ai-panel](https://github.com/ai-dashboad/ai-panel)** — Self-hosted API gateway with usage reports, per-token billing, user quotas, and provider failover.
 
+**[GoModel](https://github.com/ENTERPILOT/GoModel)** — Self-hosted AI gateway written in Go with OpenAI-, Anthropic- and Gemini-compatible APIs, failover, budgets and usage tracking.
+
 ### Applications and CLI tools
 
 **[aflare](https://github.com/alib8b8/aflare)** — Formerly `llm-box`, this Go CLI runs local AI workflows defined in YAML.
