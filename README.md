@@ -139,6 +139,8 @@ A curated list of AI and machine learning libraries, frameworks, tools, and book
 
 **[hindsight-go-port](https://github.com/nkopylov/hindsight-go-port)** — Unofficial Go port of Hindsight that stores agent memories in PostgreSQL with pgvector and exposes them over HTTP and MCP.
 
+**[Lite Mail MCP](https://github.com/KartikJain14/lite-mail-mcp)** — Self-hosted MCP server that lets AI agents send email and attachments through an SMTP account; remote clients sign in with OAuth.
+
 **[MCP Registry](https://github.com/modelcontextprotocol/registry)** — Community registry service for publishing and discovering MCP servers.
 
 **[mcp-go](https://github.com/mark3labs/mcp-go)** — Go library for building MCP clients and servers that exchange tools, resources, and prompts.
